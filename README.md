@@ -29,6 +29,17 @@ Sem chave de API, os scripts falham com uma mensagem clara de erro
 
 Milhões de adultos por volta dos 30 anos se sentem perdidos profissionalmente: estagnados no cargo, sem saber se trocam de área, se voltam a estudar ou se recomeçam do zero — e sem ninguém que organize essa decisão com eles. O **Rumeia** é uma plataforma de clareza de carreira e propósito que combina **IA Copiloto** com **mentores e especialistas humanos**: a IA diagnostica o travamento, prepara cada sessão para que cada minuto com o profissional seja cirúrgico e acompanha a execução diária; o humano decide, confronta e responsabiliza. Assinatura recorrente + marketplace de sessões de alto valor. Público: adultos de 25 a 35+ anos em crise de direção, estagnação e falta de propósito.
 
+## Por que o Rumeia existe
+
+O Rumeia nasceu de uma dor minha. Cheguei por volta dos 30 sem clareza de
+direção profissional e de propósito — estagnado, sem saber se trocava de
+área, se voltava a estudar ou se recomeçava do zero. E descobri que não
+estava sozinho: milhões de adultos passam pelo mesmo.
+
+Hoje, com garra, estou evoluindo — e construindo o aplicativo que eu
+queria ter encontrado naquela época. Quero ajudar milhões de pessoas a
+encontrarem o próprio rumo.
+
 ## O problema
 
 - Aos ~30 anos, a carreira que parecia certa já não cabe — mas trocar de área parece recomeçar do zero.
