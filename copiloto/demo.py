@@ -3,6 +3,8 @@
 Usa respostas de exemplo embutidas (um usuário fictício) e roda em sequência:
     1. Mapeador de Travamento e Cenários
     2. Preparador Pré-Sessão (dossiê para o mentor)
+    3. Pós-Sessão (plano de ação a partir do resumo da sessão)
+    4. Simulador de Conversas Difíceis (2 falas roteirizadas + feedback)
 
 Uso:
     python3 demo.py
@@ -23,7 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from cliente_grok import chamar_grok  # noqa: E402
 from mapeador import montar_contexto as montar_contexto_mapeador  # noqa: E402
+from pos_sessao import montar_contexto as montar_contexto_pos_sessao  # noqa: E402
 from preparador import montar_contexto as montar_contexto_preparador  # noqa: E402
+from simulador import gerar_feedback, proxima_fala  # noqa: E402
 
 BASE = Path(__file__).resolve().parent
 
@@ -77,6 +81,40 @@ def carregar_prompt(nome: str) -> str:
     return (BASE / "prompts" / nome).read_text(encoding="utf-8")
 
 
+# ---------------------------------------------------------------------------
+# Exemplo fictício da sessão com o mentor (etapa 3) e da simulação (etapa 4)
+# ---------------------------------------------------------------------------
+SESSAO_EXEMPLO = {
+    "data_sessao": date.today().isoformat(),
+    "objetivo_sessao": "Decidir se migro para dados ou se fico e mudo por dentro.",
+    "resumo": "O mentor disse que a transição para dados é viável, mas não "
+    "urgente: faltam base de Python e um projeto concreto para mostrar. "
+    "Combinamos: retomar o curso de Python (2 capítulos por semana), "
+    "montar um projeto com dados do trabalho atual e pedir um projeto novo "
+    "ao gestor na próxima semana. O mentor sugeriu, sem combinar, que eu "
+    "procurasse vagas juniores de dados já neste mês.",
+    "notas": "Rafael tem 5h/semana. Medo de largar salário estável.",
+    "proxima_sessao": "não combinada",
+}
+
+SIMULACAO_EXEMPLO = {
+    "cenario": "Negociação salarial",
+    "outro_lado": "Gestor",
+    "objetivo": "Pedir um projeto novo e sinalizar que quero crescer — sem "
+    "ameaçar sair.",
+    "dificuldade": 2,
+    "contexto": "Gestor novo há 2 anos, não conhece bem o trabalho de Rafael.",
+}
+
+# Falas roteirizadas do usuário fictício na simulação.
+FALAS_EXEMPLO = [
+    "Queria conversar sobre meu crescimento aqui. Faz 2 anos que estou no "
+    "mesmo cargo e gostaria de assumir um projeto novo, algo com dados.",
+    "Entendo que o time está cheio, mas posso começar com algo pequeno, "
+    "umas 3 horas por semana, e mostrar resultado antes de pedir mais.",
+]
+
+
 def main() -> int:
     print("=" * 60)
     print("RUMEIA — Demonstração do IA Copiloto")
@@ -119,6 +157,31 @@ def main() -> int:
             temperature=0.5,
         )
         print(dossie)
+
+        print("\n--- Etapa 3: Pós-Sessão (plano de ação) ---\n")
+        plano = chamar_grok(
+            system=carregar_prompt("pos_sessao.md"),
+            user=montar_contexto_pos_sessao(SESSAO_EXEMPLO),
+            temperature=0.5,
+        )
+        print(plano)
+
+        print("\n--- Etapa 4: Simulador de Conversas Difíceis ---\n")
+        print(
+            f"Cena: {SIMULACAO_EXEMPLO['cenario']} — "
+            f"você fala com {SIMULACAO_EXEMPLO['outro_lado']} "
+            f"(dificuldade {SIMULACAO_EXEMPLO['dificuldade']}).\n"
+        )
+        historico: list[dict[str, str]] = []
+        for fala_usuario in FALAS_EXEMPLO:
+            fala_gestor = proxima_fala(SIMULACAO_EXEMPLO, historico)
+            print(f"Gestor: {fala_gestor}\n")
+            historico.append({"rotulo": "Gestor", "texto": fala_gestor})
+            print(f"Você: {fala_usuario}\n")
+            historico.append({"rotulo": "Você", "texto": fala_usuario})
+        print("--- fim da cena, feedback abaixo ---\n")
+        feedback = gerar_feedback(SIMULACAO_EXEMPLO, historico)
+        print(feedback)
     except RuntimeError as erro:
         # Erro esperado e amigável: sem chave ou sem SDK.
         print(f"Não foi possível rodar a demonstração:\n{erro}", file=sys.stderr)

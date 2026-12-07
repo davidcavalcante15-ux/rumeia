@@ -20,8 +20,8 @@ Repositório do projeto: <https://github.com/davidcavalcante15-ux/rumeia>
 |---|---|---|
 | **Mapeador de Travamento e Cenários** | `mapeador.py` + `prompts/mapeador.md` | Entrevista curta (até 8 perguntas adaptativas) e gera o mapa do travamento + 3 cenários. Nunca afirma causa como fato: hipóteses com grau de confiança. |
 | **Preparador Pré-Sessão** | `preparador.py` + `prompts/preparador.md` | Gera o dossiê de no máximo 1 página para o mentor ler antes da sessão: contexto, objetivo, histórico, hipóteses, perguntas-chave, o que NÃO discutir e tempo por tópico. Só usa o que o usuário disse. |
-| **Pós-Sessão** | `prompts/pos_sessao.md` | (System prompt pronto; CLI a implementar) Transforma o resumo da sessão em plano de ação: no máx. 5 compromissos, cada um com dono, prazo e critério de feito. Nada que o mentor não tenha dito vira compromisso. |
-| **Simulador de Conversas Difíceis** | `prompts/simulador.md` | (System prompt pronto; CLI a implementar) Simula negociação salarial, transição de área e entrevistas, com dificuldade progressiva e feedback com exemplo de frase melhor. |
+| **Pós-Sessão** | `pos_sessao.py` + `prompts/pos_sessao.md` | Transforma o resumo da sessão em plano de ação: no máx. 5 compromissos, cada um com dono, prazo e critério de feito. Nada que o mentor não tenha dito vira compromisso; sugestões não confirmadas vão para "a confirmar". |
+| **Simulador de Conversas Difíceis** | `simulador.py` + `prompts/simulador.md` | Simula negociação salarial, transição de área e entrevistas: o Grok interpreta o outro lado com dificuldade progressiva (1–5), uma fala por vez, e devolve feedback com exemplo de frase melhor. Comandos: `pausa` (feedback no meio) e `sair` (encerra com feedback final). |
 
 O cliente de API é `cliente_grok.py`: lê `XAI_API_KEY` e `GROK_MODEL`
 (padrão `grok-4`) do ambiente/`.env` e expõe `chamar_grok(system, user,
@@ -51,12 +51,15 @@ cp .env.example .env
 
 ### Demonstração (não interativa)
 
-Roda Mapeador + Preparador em sequência com um usuário fictício de exemplo
+Roda as 4 ferramentas em sequência com um usuário fictício de exemplo
 (31 anos, analista, estagnado há 2 anos, cogitando transição para dados):
 
 ```bash
 python3 demo.py
 ```
+
+Etapas: 1) Mapeador → 2) Preparador (dossiê) → 3) Pós-Sessão (plano de
+ação) → 4) Simulador (2 falas roteirizadas + feedback).
 
 ### Mapeador (CLI interativo)
 
@@ -95,6 +98,60 @@ Ou em modo interativo (o script pergunta um campo por vez):
 python3 preparador.py
 ```
 
+### Pós-Sessão
+
+Com arquivo de texto (resumo livre) ou JSON:
+
+```bash
+python3 pos_sessao.py --resumo resumo.txt
+python3 pos_sessao.py --resumo sessao.json --saida plano.md
+```
+
+Exemplo de `sessao.json`:
+
+```json
+{
+  "data_sessao": "2026-12-07",
+  "objetivo_sessao": "Decidir se migro para dados ou fico e mudo por dentro",
+  "resumo": "O mentor disse que a transição é viável, mas faltam base de Python e um projeto concreto. Combinamos retomar o curso, 2 capítulos por semana.",
+  "notas": "5h/semana disponíveis. Medo de largar o salário estável.",
+  "proxima_sessao": "não combinada"
+}
+```
+
+Ou em modo interativo (o script pergunta um campo por vez):
+
+```bash
+python3 pos_sessao.py
+```
+
+### Simulador de Conversas Difíceis
+
+```bash
+python3 simulador.py
+```
+
+O script pergunta o cenário (1. Negociação salarial, 2. Transição de
+área, 3. Entrevistas, 4. Outro cenário), quem é o outro lado, o objetivo
+e a dificuldade inicial (1–5). Depois a cena roda uma fala por vez:
+o Grok fala como o outro lado, você responde. Comandos durante a cena:
+`pausa` (feedback no meio da cena) e `sair` (encerra com feedback final).
+
+## Testes
+
+A suíte de testes usa pytest e **não chama a API real do Grok**: o cliente
+é substituído por um mock em todos os testes de comportamento.
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest tests/ -v
+```
+
+Os testes cobrem: leitura de chave/modelo e erro sem chave (`cliente_grok`),
+montagem de contexto (nunca inventa dados), CLIs com entrada/saída de
+arquivo, o loop do Simulador (setup, transcrição, feedback) e o `demo.py`
+completo (4 etapas) com Grok mockado.
+
 ## Sem chave de API
 
 Sem `XAI_API_KEY` definida, qualquer script falha com esta mensagem clara:
@@ -109,33 +166,29 @@ Defina XAI_API_KEY no .env — veja .env.example
 Para testar de verdade: crie a chave em <https://console.x.ai>, coloque-a no
 `.env` e rode `python3 demo.py` novamente.
 
-## Publicação (quando quiser subir ao GitHub)
+## Repositório
 
-O repositório previsto é <https://github.com/davidcavalcante15-ux/rumeia>
-(usuário GitHub: `davidcavalcante15-ux`). Nada foi publicado a partir desta
-demo — os passos abaixo são apenas o roteiro para quando o David decidir subir:
-
-```bash
-cd ~/workspace/rumeia
-git init                                   # se ainda não for um repo
-git remote add origin https://github.com/davidcavalcante15-ux/rumeia.git
-git add copiloto
-git status                                 # confira: .env NÃO pode aparecer aqui
-git commit -m "Demo do IA Copiloto (Grok)"
-git push -u origin main
-```
+O projeto é <https://github.com/davidcavalcante15-ux/rumeia> (usuário
+GitHub: `davidcavalcante15-ux`). A integração contínua (`.github/workflows/ci.yml`)
+roda os testes em todo push e pull request para a branch `main`.
 
 ## Estrutura
 
 ```text
 copiloto/
 ├── README.md
-├── requirements.txt
+├── requirements.txt           # dependências de execução (openai, python-dotenv)
+├── requirements-dev.txt       # dependências de desenvolvimento (pytest)
 ├── .env.example
 ├── cliente_grok.py      # cliente fino do Grok (SDK OpenAI + base_url xAI)
 ├── mapeador.py          # CLI interativo do Mapeador
 ├── preparador.py        # CLI do Preparador Pré-Sessão
-├── demo.py              # demonstração não interativa (Mapeador + Preparador)
+├── pos_sessao.py        # CLI do Pós-Sessão (plano de ação)
+├── simulador.py         # CLI interativo do Simulador de Conversas Difíceis
+├── demo.py              # demonstração não interativa (4 ferramentas)
+├── tests/
+│   ├── conftest.py
+│   └── test_copiloto.py # 21 testes (mock do cliente Grok, sem rede)
 └── prompts/
     ├── mapeador.md
     ├── preparador.md

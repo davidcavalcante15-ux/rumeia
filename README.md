@@ -1,10 +1,29 @@
 # Rumeia — clareza de carreira e propósito
 
+[![CI](https://github.com/davidcavalcante15-ux/rumeia/actions/workflows/ci.yml/badge.svg)](https://github.com/davidcavalcante15-ux/rumeia/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](copiloto/)
+
 > **Encontre o rumo. Recomece com clareza.**
 
 **Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 **Candidatura:** [Grok for Builders](https://grok.com/builders)
-**Status:** especificação completa + demonstração funcional do IA Copiloto (ver [copiloto/](copiloto/))
+**Status:** especificação completa + IA Copiloto funcional com as 4 ferramentas (ver [copiloto/](copiloto/)), testes automatizados e CI no GitHub Actions
+
+## Quickstart
+
+```bash
+git clone https://github.com/davidcavalcante15-ux/rumeia.git
+cd rumeia/copiloto
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env   # edite e cole sua XAI_API_KEY (https://console.x.ai)
+python demo.py         # roda as 4 ferramentas com um usuário fictício
+python -m pytest tests/ -v   # testes (não precisam de chave — Grok é mockado)
+```
+
+Sem chave de API, os scripts falham com uma mensagem clara de erro
+(não com traceback confuso). Detalhes em [copiloto/README.md](copiloto/README.md).
 
 ## O pitch
 
@@ -48,26 +67,44 @@ A demonstração em [`copiloto/`](copiloto/) usa a API do Grok (xAI, compatível
 
 Detalhes, economia unitária (marcada como estimativa) e métricas: [docs/01-prd.md](docs/01-prd.md).
 
+## Arquitetura (visão geral)
+
+O produto é um loop fechado — o **Plano Rumeia 90** — e o Copiloto é a
+camada de IA que o move: diagnostica (Mapeador), prepara (Preparador),
+consolida (Pós-Sessão) e treina (Simulador). Tudo passa por um único
+cliente fino da API do Grok (`copiloto/cliente_grok.py`), com system
+prompts versionados em `copiloto/prompts/` e guardrails que proíbem o
+Copiloto de inventar dados do usuário. Detalhes técnicos, fluxo de dados
+e decisões em [docs/06-arquitetura-tecnica.md](docs/06-arquitetura-tecnica.md).
+
 ## Mapa do repositório
 
 ```
 rumeia/
 ├── README.md                      # este arquivo
+├── CONTRIBUTING.md                # como contribuir
+├── LICENSE                        # MIT
 ├── .gitignore                     # nunca commitar .env nem venv
+├── .github/workflows/ci.yml       # CI: py_compile + pytest (Python 3.12)
 ├── docs/
 │   ├── 01-prd.md                  # PRD completo: visão, personas, histórias, preços, métricas, riscos, LGPD
 │   ├── 02-arquitetura-informacao.md  # Mapa de IA, wireframes textuais das 15 telas, 9 fluxos, paywall
 │   ├── 03-regras-ia.md           # Regras da IA pré/pós-sessão, dossiê, guardrails, triagem ética, avaliação
 │   ├── 04-mvp-validacao.md        # Escopo do MVP, 6 experimentos, aquisição de usuários e mentores, 12 semanas
-│   └── 05-landing.md              # Copy completa da landing page (prova social a coletar, sem depoimentos inventados)
-└── copiloto/                      # Demonstração funcional do IA Copiloto (API do Grok)
+│   ├── 05-landing.md              # Copy completa da landing page (prova social a coletar, sem depoimentos inventados)
+│   └── 06-arquitetura-tecnica.md  # Stack, fluxo de dados, uso do Grok, testes e segurança
+└── copiloto/                      # IA Copiloto funcional (API do Grok)
     ├── README.md                  # setup e comandos
     ├── cliente_grok.py            # cliente fino da API xAI
     ├── mapeador.py                # CLI: entrevista → mapa do travamento + 3 cenários
     ├── preparador.py              # CLI: respostas → dossiê pré-sessão (Markdown)
-    ├── demo.py                    # demo não interativa com usuário fictício
+    ├── pos_sessao.py              # CLI: resumo da sessão → plano de ação (Markdown)
+    ├── simulador.py               # CLI interativo: simula conversas difíceis + feedback
+    ├── demo.py                    # demo não interativa (4 ferramentas, usuário fictício)
+    ├── tests/                     # 21 testes pytest (mock do cliente Grok, sem rede)
     ├── prompts/                   # system prompts: mapeador, preparador, pos_sessao, simulador
-    ├── requirements.txt
+    ├── requirements.txt           # execução (openai, python-dotenv)
+    ├── requirements-dev.txt       # desenvolvimento (pytest)
     └── .env.example               # XAI_API_KEY (nunca commitar o .env real)
 ```
 
@@ -80,34 +117,67 @@ cd copiloto
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env   # edite e cole sua XAI_API_KEY
-python demo.py         # roda Mapeador → Preparador com um usuário fictício
+python demo.py         # roda as 4 ferramentas com um usuário fictício
 python mapeador.py     # entrevista interativa do Mapeador de Travamento
 python preparador.py --respostas exemplo.json --saida dossie.md
+python pos_sessao.py --resumo sessao.json --saida plano.md
+python simulador.py    # simulação interativa de conversas difíceis
 ```
+
+## Exemplo de saída do demo (ilustrativo)
+
+> ⚠️ **Exemplo ilustrativo do formato de saída — não é uma saída real do
+> Grok.** Os textos abaixo mostram a *estrutura* que as ferramentas geram
+> (com o usuário fictício Rafael, 31 anos, analista estagnado há 2 anos).
+> A saída real varia a cada chamada à API.
+
+```markdown
+# Plano de Ação — Pós-Sessão Rumeia
+
+**Data da sessão:** 2026-12-07
+**Objetivo da sessão (recap):** Decidir se migro para dados ou fico e mudo por dentro.
+
+## Compromissos (máx. 5)
+
+### 1. Retomar o curso de Python
+- **Dono:** Rafael
+- **Prazo:** 2 capítulos por semana, revisão na próxima sessão
+- **Critério de feito:** 2 capítulos concluídos por semana, com exercícios feitos
+- **Origem:** combinado na sessão com o mentor
+
+## Sugestões do mentor — a confirmar
+- Procurar vagas juniores de dados já neste mês
+
+## Próxima sessão
+**Quando:** não combinada
+**Pauta sugerida:** revisar o avanço no curso e o projeto com dados do trabalho atual
+```
+
+O Mapeador devolve o mapa do travamento + 3 cenários; o Preparador, o
+dossiê de 1 página para o mentor; o Simulador, a cena e o feedback com
+1 frase melhor por rodada — todos em Markdown, no mesmo padrão.
+
+## Roadmap
+
+- [x] Especificação completa (PRD, arquitetura, regras de IA, MVP, landing).
+- [x] IA Copiloto funcional: Mapeador, Preparador, Pós-Sessão e Simulador com a API do Grok.
+- [x] Testes automatizados (pytest) + CI no GitHub Actions.
+- [ ] App mobile (telas do `docs/02`) — backend, marketplace de mentores, pagamentos.
+- [ ] Raio-X de Mercado com dados em tempo real do Grok (X).
+- [ ] Diário de clareza com detecção de padrões.
+- [ ] Lançamento do MVP (12 semanas, ver `docs/04-mvp-validacao.md`).
 
 ## Status
 
 - ✅ Especificação completa (PRD, arquitetura, regras de IA, MVP, landing).
-- ✅ Demo funcional do Copiloto (Mapeador e Preparador com a API do Grok; prompts de Pós-Sessão e Simulador prontos, CLIs a implementar).
+- ✅ IA Copiloto funcional com as 4 ferramentas (Mapeador, Preparador, Pós-Sessão e Simulador) usando a API do Grok.
+- ✅ 21 testes automatizados + CI (Python 3.12) em todo push/PR para `main`.
 - ⏳ A implementar: app mobile (telas do `docs/02`), backend, marketplace de mentores, pagamentos.
 - 🔒 Regra do repositório: nenhum número de mercado, projeção ou benchmark é apresentado como fato — tudo está marcado como **ESTIMATIVA a validar**. Nenhuma parceria, credencial ou depoimento foi inventado.
 
-## Publicar no GitHub
-
-O repositório ainda não existe no remoto — tudo está pronto localmente. Para publicar na conta **davidcavalcante15-ux** (perfil existe, mas estava vazio em 07/12/2026 — este será o primeiro repositório):
-
-```bash
-cd ~/workspace/rumeia
-git init
-git add .
-git commit -m "Rumeia: especificação completa + demo do IA Copiloto (Grok API)"
-git branch -M main
-git remote add origin https://github.com/davidcavalcante15-ux/rumeia.git
-git push -u origin main
-```
-
-Depois, no GitHub: crie o repositório `rumeia` (público) **antes** do push, e complete o perfil (nome, bio e foto) — um perfil vazio enfraquece a candidatura. O link do trabalho para o formulário do Grok for Builders é https://github.com/davidcavalcante15-ux/rumeia.
-
 ## Decisões pendentes
 
-Antes de lançar: nome final (Rumeia ou alternativa), grade exata de benefícios por plano, psicólogos no lançamento ou depois, e preços finais. Lista completa em [docs/01-prd.md](docs/01-prd.md) (§13 — Decisões pendentes).
+Antes de lançar: grade exata de benefícios por plano, psicólogos no
+lançamento ou depois, e preços finais. O nome está decidido: **Rumeia**
+(verificado com 0 processos no INPI em busca exata, dados até 01/12/2026).
+Lista completa em [docs/01-prd.md](docs/01-prd.md) (§13 — Decisões pendentes).
