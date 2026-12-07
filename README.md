@@ -43,13 +43,15 @@ lack of purpose.
 
 ## Why Rumeia exists
 
-Rumeia was born from a pain of mine. I reached around 30 without clarity
-about my professional direction and purpose — stuck, unsure whether to
-switch fields, go back to school, or start over from scratch. And I found
-out I wasn't alone: millions of adults go through the same thing.
+I built this because I lived the problem.
 
-Today, with grit, I'm evolving — and building the app I wish I had found
-back then. I want to help millions of people find their own direction.
+I sold tech for 7 years. Then I got close to 30 and had no idea what came next. Switch fields? Go back to school? Start over from scratch? I asked around. Nobody had a straight answer — just "follow your passion" and a course to buy.
+
+I'm not the only one. LinkedIn asked 6,014 people aged 25–33: [75% had been through a quarter-life crisis](https://news.linkedin.com/2017/11/new-linkedin-research-shows-75-percent-of-25-33-year-olds-have-e). 56% wanted advice but didn't know where to go. 43% wanted a mentor but didn't have the connections. And once the doubt shows up, people wait — 3.1 years on average before taking a concrete step ([Brenau, n=503](https://online.brenau.edu/resources/article/ai-proof-jobs-career-reset/)).
+
+So I built the app I wished existed. Rumeia is 5 tabs around one loop — the **Plano Rumeia 90** (Diagnose → Focus → Weekly Sprints → Review) — and an AI Copilot with 4 tools that run on the Grok API: the Mapper finds your one bottleneck and draws 3 scenarios, the Preparer writes a 1-page dossier so your mentor's minutes count, Post-Session turns the call into max 5 commitments with owner, deadline and definition of done, and the Simulator lets you rehearse the hard conversations before they count.
+
+**What it doesn't do:** it's not therapy. It won't pick your dream job for you. It tells you the next small step — and checks you did it.
 
 ## The problem
 

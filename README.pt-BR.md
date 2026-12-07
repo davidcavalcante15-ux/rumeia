@@ -34,14 +34,15 @@ Milhões de adultos por volta dos 30 anos se sentem perdidos profissionalmente: 
 
 ## Por que o Rumeia existe
 
-O Rumeia nasceu de uma dor minha. Cheguei por volta dos 30 sem clareza de
-direção profissional e de propósito — estagnado, sem saber se trocava de
-área, se voltava a estudar ou se recomeçava do zero. E descobri que não
-estava sozinho: milhões de adultos passam pelo mesmo.
+Eu construí isso porque eu vivi o problema.
 
-Hoje, com garra, estou evoluindo — e construindo o aplicativo que eu
-queria ter encontrado naquela época. Quero ajudar milhões de pessoas a
-encontrarem o próprio rumo.
+Vendi tecnologia por 7 anos. Aí cheguei perto dos 30 sem saber o que vinha depois. Trocar de área? Voltar a estudar? Recomeçar do zero? Perguntei por aí. Ninguém tinha uma resposta direta — só "siga sua paixão" e um curso para comprar.
+
+E não sou só eu. O LinkedIn perguntou a 6.014 pessoas de 25 a 33 anos: [75% já tinham passado por uma crise de um quarto de vida](https://news.linkedin.com/2017/11/new-linkedin-research-shows-75-percent-of-25-33-year-olds-have-e). 56% queriam conselhos, mas não sabiam onde procurar. 43% queriam um mentor, mas não tinham os contatos. E quando a dúvida aparece, as pessoas esperam — 3,1 anos em média até dar um passo concreto ([Brenau, n=503](https://online.brenau.edu/resources/article/ai-proof-jobs-career-reset/)).
+
+Então construí o aplicativo que eu queria ter encontrado. O Rumeia são 5 abas em torno de um loop — o **Plano Rumeia 90** (Diagnóstico → Foco → Sprints semanais → Revisão) — e um IA Copiloto com 4 ferramentas rodando na API do Grok: o Mapeador encontra o seu único gargalo e desenha 3 cenários, o Preparador escreve um dossiê de 1 página para os minutos do mentor valerem, o Pós-Sessão transforma a conversa em no máximo 5 compromissos com dono, prazo e critério de feito, e o Simulador deixa você ensaiar as conversas difíceis antes que elas contem.
+
+**O que ele não faz:** não é terapia. Não vai escolher o emprego dos seus sonhos por você. Ele te diz o próximo pequeno passo — e confere se você deu.
 
 ## O problema
 
