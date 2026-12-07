@@ -5,6 +5,7 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](copiloto/)
 
 > **Encontre o rumo. Recomece com clareza.**
+> *Find your direction. Restart with clarity.*
 
 **Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 **Candidatura:** [Grok for Builders](https://grok.com/builders)
