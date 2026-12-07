@@ -1,0 +1,45 @@
+# CI do Rumeia — testes do IA Copiloto (Python)
+#
+# Roda em todo push e pull request para a branch main:
+# 1. compila todos os arquivos .py do copiloto (py_compile)
+# 2. roda a suíte de testes com pytest (sem chave de API real — o cliente
+#    Grok é mockado nos testes; nenhuma chamada de rede é feita)
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  testes:
+    name: Testes do Copiloto (Python 3.12)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: copiloto/requirements.txt
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r copiloto/requirements.txt
+          pip install -r copiloto/requirements-dev.txt
+
+      - name: Compilar todos os .py
+        run: python -m py_compile copiloto/*.py copiloto/tests/*.py
+
+      - name: Rodar os testes
+        run: python -m pytest copiloto/tests/ -v
+        env:
+          # Garante que nenhum teste dependa de chave real por acidente.
+          XAI_API_KEY: ""
