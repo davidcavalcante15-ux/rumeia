@@ -1,15 +1,17 @@
-# Rumeia — clareza de carreira e propósito
+# Rumeia — career clarity and purpose
+
+> 🌐 **Leia em português:** [README.pt-BR.md](README.pt-BR.md)
 
 [![CI](https://github.com/davidcavalcante15-ux/rumeia/actions/workflows/ci.yml/badge.svg)](https://github.com/davidcavalcante15-ux/rumeia/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](copiloto/)
 
-> **Encontre o rumo. Recomece com clareza.**
-> *Find your direction. Restart with clarity.*
+> **Find your direction. Restart with clarity.**
+> *Encontre o rumo. Recomece com clareza.*
 
-**Repositório:** https://github.com/davidcavalcante15-ux/rumeia
-**Candidatura:** [Grok for Builders](https://grok.com/builders)
-**Status:** especificação completa + IA Copiloto funcional com as 4 ferramentas (ver [copiloto/](copiloto/)), testes automatizados e CI no GitHub Actions
+**Repository:** https://github.com/davidcavalcante15-ux/rumeia
+**Application:** [Grok for Builders](https://grok.com/builders)
+**Status:** complete specification + working AI Copilot with all 4 tools (see [copiloto/](copiloto/)), automated tests and CI on GitHub Actions
 
 ## Quickstart
 
@@ -18,130 +20,191 @@ git clone https://github.com/davidcavalcante15-ux/rumeia.git
 cd rumeia/copiloto
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # edite e cole sua XAI_API_KEY (https://console.x.ai)
-python demo.py         # roda as 4 ferramentas com um usuário fictício
-python -m pytest tests/ -v   # testes (não precisam de chave — Grok é mockado)
+cp .env.example .env   # edit it and paste your XAI_API_KEY (https://console.x.ai)
+python demo.py         # runs the 4 tools with a fictional user
+python -m pytest tests/ -v   # tests (no key needed — Grok is mocked)
 ```
 
-Sem chave de API, os scripts falham com uma mensagem clara de erro
-(não com traceback confuso). Detalhes em [copiloto/README.md](copiloto/README.md).
+Without an API key, the scripts fail with a clear error message
+(not a confusing traceback). Details in [copiloto/README.md](copiloto/README.md).
 
-## O pitch
+## The pitch
 
-Milhões de adultos por volta dos 30 anos se sentem perdidos profissionalmente: estagnados no cargo, sem saber se trocam de área, se voltam a estudar ou se recomeçam do zero — e sem ninguém que organize essa decisão com eles. O **Rumeia** é uma plataforma de clareza de carreira e propósito que combina **IA Copiloto** com **mentores e especialistas humanos**: a IA diagnostica o travamento, prepara cada sessão para que cada minuto com o profissional seja cirúrgico e acompanha a execução diária; o humano decide, confronta e responsabiliza. Assinatura recorrente + marketplace de sessões de alto valor. Público: adultos de 25 a 35+ anos em crise de direção, estagnação e falta de propósito.
+Millions of adults around 30 feel professionally lost: stuck in their role,
+unsure whether to switch fields, go back to school, or start over from
+scratch — with nobody to help them organize that decision. **Rumeia** is a
+career-clarity and purpose platform that combines an **AI Copilot** with
+**human mentors and specialists**: the AI diagnoses the blockage, prepares
+every session so each minute with the professional is surgical, and follows
+up on daily execution; the human decides, challenges, and holds the user
+accountable. Recurring subscription + marketplace of high-value sessions.
+Audience: adults aged 25 to 35+ in a crisis of direction, stagnation, and
+lack of purpose.
 
-## Por que o Rumeia existe
+## Why Rumeia exists
 
-O Rumeia nasceu de uma dor minha. Cheguei por volta dos 30 sem clareza de
-direção profissional e de propósito — estagnado, sem saber se trocava de
-área, se voltava a estudar ou se recomeçava do zero. E descobri que não
-estava sozinho: milhões de adultos passam pelo mesmo.
+Rumeia was born from a pain of mine. I reached around 30 without clarity
+about my professional direction and purpose — stuck, unsure whether to
+switch fields, go back to school, or start over from scratch. And I found
+out I wasn't alone: millions of adults go through the same thing.
 
-Hoje, com garra, estou evoluindo — e construindo o aplicativo que eu
-queria ter encontrado naquela época. Quero ajudar milhões de pessoas a
-encontrarem o próprio rumo.
+Today, with grit, I'm evolving — and building the app I wish I had found
+back then. I want to help millions of people find their own direction.
 
-## O problema
+## The problem
 
-- Aos ~30 anos, a carreira que parecia certa já não cabe — mas trocar de área parece recomeçar do zero.
-- Terapia ajuda no emocional, cursos ensinam habilidades, coaching promete demais: nada organiza a **decisão** de carreira com dados, plano e acompanhamento.
-- Sessões com mentores caros são desperdiçadas sem preparação: meia hora se vai só explicando o contexto.
+- At ~30, the career that once seemed right no longer fits — but switching fields feels like starting over from zero.
+- Therapy helps emotionally, courses teach skills, coaching overpromises: nothing organizes the **career decision** with data, a plan, and follow-up.
+- Sessions with expensive mentors are wasted without preparation: half an hour goes by just explaining the context.
 
-## A solução
+## The solution
 
-Cinco abas, um loop central — o **Plano Rumeia 90** (Diagnóstico → Foco → Sprints semanais → Revisão):
+Five tabs, one central loop — the **Plano Rumeia 90** (Diagnosis → Focus → Weekly Sprints → Review):
 
-| Aba | O que faz |
+| Tab | What it does |
 | --- | --- |
-| **Início — Hub de Clareza** | Diagnóstico contínuo com IA, trilhas de recomeço, resumo do Plano 90, sessões sob demanda |
-| **Profissões — Raio-X de Mercado** | Enciclopédia viva de profissões: rotina real sem romantização, salários com fonte e data, habilidades, impacto da IA, cursos |
-| **Mentores & Especialistas** | Busca filtrada por área, desafio e momento de vida; agendamento ou sob demanda; mentores e psicólogos com separação ética clara entre terapia e mentoria |
-| **IA Copiloto** | Mapeador de Travamento e Cenários; Preparador Pré-Sessão (dossiê para o mentor); Pós-Sessão (plano de ação); Simulador de conversas difíceis |
-| **Evolução** | Diário de clareza com detecção de padrões, metas semanais, grupos pequenos de apoio por fase de vida — sem ruído de rede social |
+| **Home — Clarity Hub** | Continuous AI diagnosis, restart tracks, Plano 90 summary, on-demand sessions |
+| **Careers — Market X-Ray** | A living encyclopedia of careers: real day-to-day routine without romanticizing, salaries with source and date, required skills, AI impact, courses |
+| **Mentors & Specialists** | Search filtered by field, challenge, and life moment; scheduled or on-demand sessions; mentors and psychologists with a clear ethical line between therapy and mentorship |
+| **AI Copilot** | Blockage & Scenario Mapper; Pre-Session Preparer (dossier for the mentor); Post-Session (action plan); Difficult-Conversation Simulator |
+| **Progress** | Clarity diary with pattern detection, weekly goals, small support groups by life stage — no social-network noise |
 
-**Conceito central — a "sessão cirúrgica":** a IA prepara, o humano executa. Antes da chamada, o Copiloto entrevista o usuário e gera um dossiê de 1 página para o mentor; depois, transforma a sessão em um plano de ação com dono, prazo e critério de feito.
+**Core concept — the "surgical session":** the AI prepares, the human executes. Before the call, the Copilot interviews the user and generates a 1-page dossier for the mentor; after it, it turns the session into an action plan with owner, deadline, and definition of done.
 
-## Por que Grok
+## AI Copilot — the 4 tools
 
-O Rumeia foi desenhado em cima do que só o Grok entrega junto:
+The Copilot is the AI layer that drives the Plano Rumeia 90. Every tool
+produces its output in Markdown. Details and commands in [copiloto/README.md](copiloto/README.md).
 
-- **Dados em tempo real (X):** o Raio-X de Mercado precisa de salários, vagas e tendências atuais — não de um retrato de 2 anos atrás.
-- **Raciocínio:** o Mapeador de Travamento trabalha com hipóteses, cenários e "o que precisa ser verdade" — não com respostas prontas.
-- **Voz:** o Simulador de conversas difíceis e o diagnóstico contínuo funcionam melhor falados do que digitados.
-- **API única:** texto, código, imagem, vídeo e voz sob a mesma conta — o Copiloto usa um só provedor, com um só pool de uso.
+### 🗺️ Blockage & Scenario Mapper
 
-A demonstração em [`copiloto/`](copiloto/) usa a API do Grok (xAI, compatível com o SDK OpenAI, `base_url https://api.x.ai/v1`, modelo padrão `grok-4`).
+A short interview (up to 8 adaptive questions) that returns the **blockage
+map + 3 career scenarios**. It never states a cause as fact: it works with
+hypotheses and a confidence level.
 
-## Modelo de negócio
+> **Example (demo, illustrative):** Rafael, 31, an administrative analyst
+> stuck in the same role for 2 years, considering a move into data. He says
+> he asks for new projects and never gets them, started a Python course and
+> quit halfway for lack of time, and has 5h a week available. The Mapper
+> uses those answers to draw the 3 possible scenarios.
 
-- **Assinatura recorrente:** Essencial R$ 29,90/mês · Pro R$ 59,90/mês · Imersão R$ 119,90/mês — libera conteúdo, IA avançada, Raio-X e descontos/créditos para sessões.
-- **Sessões avulsas de alto ticket:** R$ 250 a R$ 1.500+ com mentores e psicólogos, com agendamento ou encaixe rápido.
+### 📄 Pre-Session Preparer
 
-Detalhes, economia unitária (marcada como estimativa) e métricas: [docs/01-prd.md](docs/01-prd.md).
+Interviews the user before the call and generates a **dossier of at most
+1 page** for the mentor to read before the session: context, goal,
+background, hypotheses, key questions, what **not** to discuss, and time
+per topic. It only uses what the user said — nothing is invented.
 
-## Arquitetura (visão geral)
+> **Example (demo, illustrative):** session goal — "Decide whether to move
+> into data or stay and change from within, and leave with a 90-day plan";
+> hypothesis — "Maybe the blockage is lack of visibility with the new
+> manager, not lack of ability."
 
-O produto é um loop fechado — o **Plano Rumeia 90** — e o Copiloto é a
-camada de IA que o move: diagnostica (Mapeador), prepara (Preparador),
-consolida (Pós-Sessão) e treina (Simulador). Tudo passa por um único
-cliente fino da API do Grok (`copiloto/cliente_grok.py`), com system
-prompts versionados em `copiloto/prompts/` e guardrails que proíbem o
-Copiloto de inventar dados do usuário. Detalhes técnicos, fluxo de dados
-e decisões em [docs/06-arquitetura-tecnica.md](docs/06-arquitetura-tecnica.md).
+### ✅ Post-Session
 
-## Mapa do repositório
+Turns the session summary into an **action plan with at most 5
+commitments**, each with an owner, a deadline, and a definition of done.
+Nothing the mentor didn't say becomes a commitment: unconfirmed
+suggestions go under "to confirm".
+
+> **Example (demo, illustrative):** "Resume the Python course — Owner:
+> Rafael; Deadline: 2 chapters a week; Definition of done: 2 chapters
+> completed a week, with the exercises done."
+
+### 🎭 Difficult-Conversation Simulator
+
+Trains salary negotiation, career transitions, and interviews: Grok plays
+the other side with **progressive difficulty (1–5)**, one line at a time,
+and returns **feedback with an example of a better line**. Commands
+`pausa` (mid-scene feedback) and `sair` (ends with final feedback).
+
+> **Example (demo, illustrative):** a salary-negotiation scene with the
+> manager — Rafael wants to ask for a new project and signal he wants to
+> grow, without threatening to leave.
+
+## Why Grok
+
+Rumeia was designed around what only Grok delivers together:
+
+- **Real-time data (X):** the Market X-Ray needs current salaries, openings, and trends — not a snapshot from 2 years ago.
+- **Reasoning:** the Blockage Mapper works with hypotheses, scenarios, and "what would have to be true" — not with ready-made answers.
+- **Voice:** the Difficult-Conversation Simulator and continuous diagnosis work better spoken than typed.
+- **A single API:** text, code, image, video, and voice under one account — the Copilot uses a single provider, with a single usage pool.
+
+The demo in [`copiloto/`](copiloto/) uses the Grok API (xAI, compatible with the OpenAI SDK, `base_url https://api.x.ai/v1`, default model `grok-4`).
+
+## Business model
+
+- **Recurring subscription:** Essencial R$29.90/month · Pro R$59.90/month · Imersão R$119.90/month — unlocks content, advanced AI, the X-Ray, and discounts/credits for sessions.
+- **One-off high-ticket sessions:** R$250 to R$1,500+ with mentors and psychologists, scheduled or quick-fit.
+
+Details, unit economics (marked as estimates), and metrics: [docs/01-prd.md](docs/01-prd.md) (in Portuguese).
+
+## Architecture (overview)
+
+The product is a closed loop — the **Plano Rumeia 90** — and the Copilot is
+the AI layer that moves it: it diagnoses (Mapper), prepares (Preparer),
+consolidates (Post-Session), and trains (Simulator). Everything goes through
+a single thin Grok API client (`copiloto/cliente_grok.py`), with versioned
+system prompts in `copiloto/prompts/` and guardrails that forbid the Copilot
+from inventing user data. Technical details, data flow, and decisions in
+[docs/06-arquitetura-tecnica.md](docs/06-arquitetura-tecnica.md) (in Portuguese).
+
+## Repository map
 
 ```
 rumeia/
-├── README.md                      # este arquivo
-├── CONTRIBUTING.md                # como contribuir
+├── README.md                      # this file (in English)
+├── README.pt-BR.md                # Portuguese version
+├── CONTRIBUTING.md                # how to contribute
 ├── LICENSE                        # MIT
-├── .gitignore                     # nunca commitar .env nem venv
+├── .gitignore                     # never commit .env or venv
 ├── .github/workflows/ci.yml       # CI: py_compile + pytest (Python 3.12)
-├── docs/
-│   ├── 01-prd.md                  # PRD completo: visão, personas, histórias, preços, métricas, riscos, LGPD
-│   ├── 02-arquitetura-informacao.md  # Mapa de IA, wireframes textuais das 15 telas, 9 fluxos, paywall
-│   ├── 03-regras-ia.md           # Regras da IA pré/pós-sessão, dossiê, guardrails, triagem ética, avaliação
-│   ├── 04-mvp-validacao.md        # Escopo do MVP, 6 experimentos, aquisição de usuários e mentores, 12 semanas
-│   ├── 05-landing.md              # Copy completa da landing page (prova social a coletar, sem depoimentos inventados)
-│   └── 06-arquitetura-tecnica.md  # Stack, fluxo de dados, uso do Grok, testes e segurança
-└── copiloto/                      # IA Copiloto funcional (API do Grok)
-    ├── README.md                  # setup e comandos
-    ├── cliente_grok.py            # cliente fino da API xAI
-    ├── mapeador.py                # CLI: entrevista → mapa do travamento + 3 cenários
-    ├── preparador.py              # CLI: respostas → dossiê pré-sessão (Markdown)
-    ├── pos_sessao.py              # CLI: resumo da sessão → plano de ação (Markdown)
-    ├── simulador.py               # CLI interativo: simula conversas difíceis + feedback
-    ├── demo.py                    # demo não interativa (4 ferramentas, usuário fictício)
-    ├── tests/                     # 21 testes pytest (mock do cliente Grok, sem rede)
+├── docs/                          # full specification (in Portuguese)
+│   ├── 01-prd.md                  # Complete PRD: vision, personas, stories, pricing, metrics, risks, LGPD
+│   ├── 02-arquitetura-informacao.md  # IA map, textual wireframes of the 15 screens, 9 flows, paywall
+│   ├── 03-regras-ia.md           # Pre/post-session AI rules, dossier, guardrails, ethical triage, evaluation
+│   ├── 04-mvp-validacao.md        # MVP scope, 6 experiments, user and mentor acquisition, 12 weeks
+│   ├── 05-landing.md              # Complete landing-page copy (social proof to collect, no invented testimonials)
+│   └── 06-arquitetura-tecnica.md  # Stack, data flow, Grok usage, tests, and security
+└── copiloto/                      # Working AI Copilot (Grok API)
+    ├── README.md                  # setup and commands
+    ├── cliente_grok.py            # thin xAI API client
+    ├── mapeador.py                # CLI: interview → blockage map + 3 scenarios
+    ├── preparador.py              # CLI: answers → pre-session dossier (Markdown)
+    ├── pos_sessao.py              # CLI: session summary → action plan (Markdown)
+    ├── simulador.py               # CLI: interactive difficult-conversation simulator + feedback
+    ├── demo.py                    # non-interactive demo (4 tools, fictional user)
+    ├── tests/                     # 21 pytest tests (mocked Grok client, no network)
     ├── prompts/                   # system prompts: mapeador, preparador, pos_sessao, simulador
-    ├── requirements.txt           # execução (openai, python-dotenv)
-    ├── requirements-dev.txt       # desenvolvimento (pytest)
-    └── .env.example               # XAI_API_KEY (nunca commitar o .env real)
+    ├── requirements.txt           # runtime (openai, python-dotenv)
+    ├── requirements-dev.txt       # development (pytest)
+    └── .env.example               # XAI_API_KEY (never commit the real .env)
 ```
 
-## Como rodar a demonstração
+## How to run the demo
 
-Pré-requisito: uma chave da API xAI (obtenha em https://console.x.ai). Sem ela, os scripts exibem uma mensagem clara de erro — não é possível testar chamadas reais sem chave.
+Prerequisite: an xAI API key (get one at https://console.x.ai). Without it, the scripts show a clear error message — real calls can't be tested without a key.
 
 ```bash
 cd copiloto
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # edite e cole sua XAI_API_KEY
-python demo.py         # roda as 4 ferramentas com um usuário fictício
-python mapeador.py     # entrevista interativa do Mapeador de Travamento
+cp .env.example .env   # edit it and paste your XAI_API_KEY
+python demo.py         # runs the 4 tools with a fictional user
+python mapeador.py     # interactive Blockage Mapper interview
 python preparador.py --respostas exemplo.json --saida dossie.md
 python pos_sessao.py --resumo sessao.json --saida plano.md
-python simulador.py    # simulação interativa de conversas difíceis
+python simulador.py    # interactive difficult-conversation simulator
 ```
 
-## Exemplo de saída do demo (ilustrativo)
+## Demo output example (illustrative)
 
-> ⚠️ **Exemplo ilustrativo do formato de saída — não é uma saída real do
-> Grok.** Os textos abaixo mostram a *estrutura* que as ferramentas geram
-> (com o usuário fictício Rafael, 31 anos, analista estagnado há 2 anos).
-> A saída real varia a cada chamada à API.
+> ⚠️ **Illustrative example of the output format — this is not real Grok
+> output.** The texts below show the *structure* the tools generate
+> (with the fictional user Rafael, 31, an analyst stuck for 2 years).
+> Real output varies on every API call. The example is in Portuguese,
+> the demo's language.
 
 ```markdown
 # Plano de Ação — Pós-Sessão Rumeia
@@ -165,31 +228,31 @@ python simulador.py    # simulação interativa de conversas difíceis
 **Pauta sugerida:** revisar o avanço no curso e o projeto com dados do trabalho atual
 ```
 
-O Mapeador devolve o mapa do travamento + 3 cenários; o Preparador, o
-dossiê de 1 página para o mentor; o Simulador, a cena e o feedback com
-1 frase melhor por rodada — todos em Markdown, no mesmo padrão.
+The Mapper returns the blockage map + 3 scenarios; the Preparer, the
+1-page dossier for the mentor; the Simulator, the scene and the feedback
+with 1 better line per round — all in Markdown, in the same format.
 
 ## Roadmap
 
-- [x] Especificação completa (PRD, arquitetura, regras de IA, MVP, landing).
-- [x] IA Copiloto funcional: Mapeador, Preparador, Pós-Sessão e Simulador com a API do Grok.
-- [x] Testes automatizados (pytest) + CI no GitHub Actions.
-- [ ] App mobile (telas do `docs/02`) — backend, marketplace de mentores, pagamentos.
-- [ ] Raio-X de Mercado com dados em tempo real do Grok (X).
-- [ ] Diário de clareza com detecção de padrões.
-- [ ] Lançamento do MVP (12 semanas, ver `docs/04-mvp-validacao.md`).
+- [x] Complete specification (PRD, architecture, AI rules, MVP, landing).
+- [x] Working AI Copilot: Mapper, Preparer, Post-Session, and Simulator with the Grok API.
+- [x] Automated tests (pytest) + CI on GitHub Actions.
+- [ ] Mobile app (screens in `docs/02`) — backend, mentor marketplace, payments.
+- [ ] Market X-Ray with real-time Grok (X) data.
+- [ ] Clarity diary with pattern detection.
+- [ ] MVP launch (12 weeks, see `docs/04-mvp-validacao.md`).
 
 ## Status
 
-- ✅ Especificação completa (PRD, arquitetura, regras de IA, MVP, landing).
-- ✅ IA Copiloto funcional com as 4 ferramentas (Mapeador, Preparador, Pós-Sessão e Simulador) usando a API do Grok.
-- ✅ 21 testes automatizados + CI (Python 3.12) em todo push/PR para `main`.
-- ⏳ A implementar: app mobile (telas do `docs/02`), backend, marketplace de mentores, pagamentos.
-- 🔒 Regra do repositório: nenhum número de mercado, projeção ou benchmark é apresentado como fato — tudo está marcado como **ESTIMATIVA a validar**. Nenhuma parceria, credencial ou depoimento foi inventado.
+- ✅ Complete specification (PRD, architecture, AI rules, MVP, landing).
+- ✅ Working AI Copilot with all 4 tools (Mapper, Preparer, Post-Session, and Simulator) using the Grok API.
+- ✅ 21 automated tests + CI (Python 3.12) on every push/PR to `main`.
+- ⏳ To build: mobile app (screens in `docs/02`), backend, mentor marketplace, payments.
+- 🔒 Repository rule: no market number, projection, or benchmark is presented as fact — everything is marked as an **ESTIMATE to be validated**. No partnership, credential, or testimonial was invented.
 
-## Decisões pendentes
+## Pending decisions
 
-Antes de lançar: grade exata de benefícios por plano, psicólogos no
-lançamento ou depois, e preços finais. O nome está decidido: **Rumeia**
-(verificado com 0 processos no INPI em busca exata, dados até 01/12/2026).
-Lista completa em [docs/01-prd.md](docs/01-prd.md) (§13 — Decisões pendentes).
+Before launch: exact benefit grid per plan, psychologists at launch or
+later, and final prices. The name is decided: **Rumeia** (verified with
+0 processes at INPI in an exact search, data through 01/12/2026).
+Full list in [docs/01-prd.md](docs/01-prd.md) (§13 — Pending decisions).
