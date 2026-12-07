@@ -1,14 +1,14 @@
-# Prumo — clareza de carreira e propósito
+# Rumeia — clareza de carreira e propósito
 
 > **Encontre o rumo. Recomece com clareza.**
 
-**Repositório:** https://github.com/davidcavalcante15-ux/prumo
+**Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 **Candidatura:** [Grok for Builders](https://grok.com/builders)
 **Status:** especificação completa + demonstração funcional do IA Copiloto (ver [copiloto/](copiloto/))
 
 ## O pitch
 
-Milhões de adultos por volta dos 30 anos se sentem perdidos profissionalmente: estagnados no cargo, sem saber se trocam de área, se voltam a estudar ou se recomeçam do zero — e sem ninguém que organize essa decisão com eles. O **Prumo** é uma plataforma de clareza de carreira e propósito que combina **IA Copiloto** com **mentores e especialistas humanos**: a IA diagnostica o travamento, prepara cada sessão para que cada minuto com o profissional seja cirúrgico e acompanha a execução diária; o humano decide, confronta e responsabiliza. Assinatura recorrente + marketplace de sessões de alto valor. Público: adultos de 25 a 35+ anos em crise de direção, estagnação e falta de propósito.
+Milhões de adultos por volta dos 30 anos se sentem perdidos profissionalmente: estagnados no cargo, sem saber se trocam de área, se voltam a estudar ou se recomeçam do zero — e sem ninguém que organize essa decisão com eles. O **Rumeia** é uma plataforma de clareza de carreira e propósito que combina **IA Copiloto** com **mentores e especialistas humanos**: a IA diagnostica o travamento, prepara cada sessão para que cada minuto com o profissional seja cirúrgico e acompanha a execução diária; o humano decide, confronta e responsabiliza. Assinatura recorrente + marketplace de sessões de alto valor. Público: adultos de 25 a 35+ anos em crise de direção, estagnação e falta de propósito.
 
 ## O problema
 
@@ -18,7 +18,7 @@ Milhões de adultos por volta dos 30 anos se sentem perdidos profissionalmente: 
 
 ## A solução
 
-Cinco abas, um loop central — o **Plano Prumo 90** (Diagnóstico → Foco → Sprints semanais → Revisão):
+Cinco abas, um loop central — o **Plano Rumeia 90** (Diagnóstico → Foco → Sprints semanais → Revisão):
 
 | Aba | O que faz |
 | --- | --- |
@@ -32,7 +32,7 @@ Cinco abas, um loop central — o **Plano Prumo 90** (Diagnóstico → Foco → 
 
 ## Por que Grok
 
-O Prumo foi desenhado em cima do que só o Grok entrega junto:
+O Rumeia foi desenhado em cima do que só o Grok entrega junto:
 
 - **Dados em tempo real (X):** o Raio-X de Mercado precisa de salários, vagas e tendências atuais — não de um retrato de 2 anos atrás.
 - **Raciocínio:** o Mapeador de Travamento trabalha com hipóteses, cenários e "o que precisa ser verdade" — não com respostas prontas.
@@ -51,7 +51,7 @@ Detalhes, economia unitária (marcada como estimativa) e métricas: [docs/01-prd
 ## Mapa do repositório
 
 ```
-prumo/
+rumeia/
 ├── README.md                      # este arquivo
 ├── .gitignore                     # nunca commitar .env nem venv
 ├── docs/
@@ -97,17 +97,17 @@ python preparador.py --respostas exemplo.json --saida dossie.md
 O repositório ainda não existe no remoto — tudo está pronto localmente. Para publicar na conta **davidcavalcante15-ux** (perfil existe, mas estava vazio em 07/12/2026 — este será o primeiro repositório):
 
 ```bash
-cd ~/workspace/prumo
+cd ~/workspace/rumeia
 git init
 git add .
-git commit -m "Prumo: especificação completa + demo do IA Copiloto (Grok API)"
+git commit -m "Rumeia: especificação completa + demo do IA Copiloto (Grok API)"
 git branch -M main
-git remote add origin https://github.com/davidcavalcante15-ux/prumo.git
+git remote add origin https://github.com/davidcavalcante15-ux/rumeia.git
 git push -u origin main
 ```
 
-Depois, no GitHub: crie o repositório `prumo` (público) **antes** do push, e complete o perfil (nome, bio e foto) — um perfil vazio enfraquece a candidatura. O link do trabalho para o formulário do Grok for Builders é https://github.com/davidcavalcante15-ux/prumo.
+Depois, no GitHub: crie o repositório `rumeia` (público) **antes** do push, e complete o perfil (nome, bio e foto) — um perfil vazio enfraquece a candidatura. O link do trabalho para o formulário do Grok for Builders é https://github.com/davidcavalcante15-ux/rumeia.
 
 ## Decisões pendentes
 
-Antes de lançar: nome final (Prumo ou alternativa), grade exata de benefícios por plano, psicólogos no lançamento ou depois, e preços finais. Lista completa em [docs/01-prd.md](docs/01-prd.md) (§13 — Decisões pendentes).
+Antes de lançar: nome final (Rumeia ou alternativa), grade exata de benefícios por plano, psicólogos no lançamento ou depois, e preços finais. Lista completa em [docs/01-prd.md](docs/01-prd.md) (§13 — Decisões pendentes).

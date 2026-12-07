@@ -1,8 +1,8 @@
-# Landing Page — Prumo
+# Landing Page — Rumeia
 
-**Produto:** Prumo — clareza de carreira e propósito
+**Produto:** Rumeia — clareza de carreira e propósito
 **Tagline:** "Encontre o rumo. Recomece com clareza."
-**Repositório:** https://github.com/davidcavalcante15-ux/prumo
+**Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 **Versão do documento:** 1.0 — 07/12/2026
 **Status:** Copy pronta para implementação. Prova social e detalhes operacionais marcados como "[coletar]" — não inventar.
 
@@ -18,7 +18,7 @@
 
 ### Subheadline
 
-O Prumo é o app de clareza de carreira e propósito para quem tem entre 25 e 35+ anos e sente que a vida profissional travou. Diagnóstico por IA, um plano de 90 dias e sessões com mentores e especialistas de verdade — para você recomeçar com clareza, sem promessas milagrosas.
+O Rumeia é o app de clareza de carreira e propósito para quem tem entre 25 e 35+ anos e sente que a vida profissional travou. Diagnóstico por IA, um plano de 90 dias e sessões com mentores e especialistas de verdade — para você recomeçar com clareza, sem promessas milagrosas.
 
 ### CTA principal
 
@@ -38,17 +38,17 @@ O Prumo é o app de clareza de carreira e propósito para quem tem entre 25 e 35
 
 ---
 
-## A solução — O que é o Prumo
+## A solução — O que é o Rumeia
 
-O Prumo junta três coisas que, separadas, não resolvem o seu problema — e juntas, resolvem:
+O Rumeia junta três coisas que, separadas, não resolvem o seu problema — e juntas, resolvem:
 
 1. **Uma IA copiloto** que te ajuda a entender onde você está travado e prepara tudo antes de cada conversa importante.
-2. **Um plano de 90 dias** — o Plano Prumo 90 — com um único foco, ações semanais e revisão constante.
+2. **Um plano de 90 dias** — o Plano Rumeia 90 — com um único foco, ações semanais e revisão constante.
 3. **Pessoas de verdade** — mentores e especialistas que já passaram pelo que você está passando e falam com você de forma direta, em sessões cirúrgicas: sem enrolação, sem conversa fiada.
 
 **A IA prepara. O humano executa. Cada minuto com um profissional é cirúrgico.**
 
-O Prumo não promete emprego, renda ou transformação em prazo fixo. Promete método, acompanhamento e honestidade — e um rumo que é seu, não emprestado.
+O Rumeia não promete emprego, renda ou transformação em prazo fixo. Promete método, acompanhamento e honestidade — e um rumo que é seu, não emprestado.
 
 ---
 
@@ -58,7 +58,7 @@ O Prumo não promete emprego, renda ou transformação em prazo fixo. Promete m�
 
 Responda a um diagnóstico guiado pela IA e descubra onde você está travado — direção, estagnação, propósito — e quais cenários fazem sentido para você.
 
-### Passo 2 — Plano Prumo 90
+### Passo 2 — Plano Rumeia 90
 
 Com o diagnóstico em mãos, você define UM foco para os próximos 90 dias e recebe ações semanais concretas. Um foco, não cinco. Um passo por vez, com revisão toda semana.
 
@@ -101,7 +101,7 @@ Escolha o plano que cabe no seu momento. Cancele quando quiser, direto no app.
 | Plano | Preço | Para quem é |
 |---|---|---|
 | **Essencial** | **R$ 29,90/mês** | Para começar: diagnóstico, Plano 90 e o básico do app. |
-| **Pro** | **R$ 59,90/mês** | Para quem quer o Prumo completo no dia a dia. **[coletar: confirmar grade de benefícios por plano — ver PRD §13, decisão 3; não listar benefícios não confirmados]** |
+| **Pro** | **R$ 59,90/mês** | Para quem quer o Rumeia completo no dia a dia. **[coletar: confirmar grade de benefícios por plano — ver PRD §13, decisão 3; não listar benefícios não confirmados]** |
 | **Imersão** | **R$ 119,90/mês** | Para quem quer acompanhamento mais próximo e profundo. **[coletar: confirmar grade de benefícios por plano]** |
 
 > **[coletar: grade de benefícios por plano — o que cada plano inclui exatamente. Não publicar a tabela de benefícios até a decisão do dono.]**
@@ -134,13 +134,13 @@ Cada sessão é preparada pela IA e termina com um plano de ação em etapas. Vo
 
 ## Prova social — A COLETAR
 
-> **[coletar: depoimento de beta tester — nome, idade/momento de vida, o que mudou com o Prumo, com autorização por escrito. Não publicar sem autorização.]**
+> **[coletar: depoimento de beta tester — nome, idade/momento de vida, o que mudou com o Rumeia, com autorização por escrito. Não publicar sem autorização.]**
 
-> **[coletar: depoimento de beta tester — nome, idade/momento de vida, o que mudou com o Prumo, com autorização por escrito. Não publicar sem autorização.]**
+> **[coletar: depoimento de beta tester — nome, idade/momento de vida, o que mudou com o Rumeia, com autorização por escrito. Não publicar sem autorização.]**
 
-> **[coletar: depoimento de beta tester — nome, idade/momento de vida, o que mudou com o Prumo, com autorização por escrito. Não publicar sem autorização.]**
+> **[coletar: depoimento de beta tester — nome, idade/momento de vida, o que mudou com o Rumeia, com autorização por escrito. Não publicar sem autorização.]**
 
-> **[coletar: depoimento de mentor — nome, área, por que participa do Prumo, com autorização por escrito.]**
+> **[coletar: depoimento de mentor — nome, área, por que participa do Rumeia, com autorização por escrito.]**
 
 > **[coletar: métricas reais do piloto — ex.: usuários ativos, sessões realizadas, Planos 90 concluídos. Só publicar números medidos, nunca estimativas como se fossem resultado.]**
 
@@ -150,15 +150,15 @@ Cada sessão é preparada pela IA e termina com um plano de ação em etapas. Vo
 
 ## FAQ — Perguntas frequentes
 
-### 1. O Prumo é terapia?
+### 1. O Rumeia é terapia?
 
-Não. O Prumo é um app de clareza de carreira e propósito. Mentoria de carreira orienta decisões profissionais; terapia cuida da saúde emocional — são coisas diferentes, e o app separa as duas com clareza. Se durante o uso aparecerem sinais de sofrimento emocional significativo, o Prumo sugere acompanhamento com psicólogo — e psicólogos habilitados também atendem na plataforma. O app não faz diagnóstico psicológico e não substitui atendimento profissional de saúde.
+Não. O Rumeia é um app de clareza de carreira e propósito. Mentoria de carreira orienta decisões profissionais; terapia cuida da saúde emocional — são coisas diferentes, e o app separa as duas com clareza. Se durante o uso aparecerem sinais de sofrimento emocional significativo, o Rumeia sugere acompanhamento com psicólogo — e psicólogos habilitados também atendem na plataforma. O app não faz diagnóstico psicológico e não substitui atendimento profissional de saúde.
 
-### 2. Para quem é o Prumo?
+### 2. Para quem é o Rumeia?
 
-Para adultos de 25 a 35+ anos que estão em crise de direção profissional, estagnados ou sem clareza de propósito — empregados, em transição ou repensando a carreira. Se você já tem história profissional e sente que ela não cabe mais em você, o Prumo é para você. Não é um app de primeiro emprego nem para menores de idade.
+Para adultos de 25 a 35+ anos que estão em crise de direção profissional, estagnados ou sem clareza de propósito — empregados, em transição ou repensando a carreira. Se você já tem história profissional e sente que ela não cabe mais em você, o Rumeia é para você. Não é um app de primeiro emprego nem para menores de idade.
 
-### 3. Como funciona a IA do Prumo?
+### 3. Como funciona a IA do Rumeia?
 
 A IA é sua copiloto: ela conduz o diagnóstico, mapeia travamentos, prepara o dossiê antes das sessões, transforma conversas em planos de ação, simula conversas difíceis e detecta padrões no seu diário. Ela usa a tecnologia Grok (xAI) e não substitui o humano: decisões de rumo, confronto e responsabilização acontecem com mentores e especialistas de verdade. Você controla o que a IA pode usar — o consentimento para uso dos seus dados é granular e pode ser revogado a qualquer momento.
 
@@ -190,18 +190,18 @@ Você já passou tempo demais andando em círculos. Faça o diagnóstico, monte 
 
 ## Rodapé
 
-**Prumo** — Encontre o rumo. Recomece com clareza.
+**Rumeia** — Encontre o rumo. Recomece com clareza.
 
-- Repositório: https://github.com/davidcavalcante15-ux/prumo
+- Repositório: https://github.com/davidcavalcante15-ux/rumeia
 - Contato: **[coletar: e-mail de contato oficial]**
 - **[coletar: link da política de privacidade]**
 - **[coletar: link dos termos de uso]**
 - LGPD: tratamos seus dados conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Você pode acessar, corrigir e solicitar a exclusão dos seus dados a qualquer momento.
 - Em caso de crise ou sofrimento intenso, procure ajuda imediata: **CVV — Centro de Valorização da Vida, 188** (ligação gratuita, 24h) ou **cvv.org.br**.
-- O Prumo não promete emprego, renda, promoção ou qualquer resultado em prazo fixo. Os conteúdos de profissões apresentam faixas salariais com fonte e data, e o impacto da IA é apresentado com o que se sabe e o que é incerto.
+- O Rumeia não promete emprego, renda, promoção ou qualquer resultado em prazo fixo. Os conteúdos de profissões apresentam faixas salariais com fonte e data, e o impacto da IA é apresentado com o que se sabe e o que é incerto.
 
-© 2026 Prumo. Todos os direitos reservados. **[coletar: razão social / CNPJ, se aplicável]**
+© 2026 Rumeia. Todos os direitos reservados. **[coletar: razão social / CNPJ, se aplicável]**
 
 ---
 
-*Copy da landing page do Prumo — repositório: https://github.com/davidcavalcante15-ux/prumo*
+*Copy da landing page do Rumeia — repositório: https://github.com/davidcavalcante15-ux/rumeia*

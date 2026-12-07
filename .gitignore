@@ -1,4 +1,4 @@
-# Prumo — .gitignore
+# Rumeia — .gitignore
 # Nunca commitar segredos: o .env real fica fora do repo.
 .env
 .env.local

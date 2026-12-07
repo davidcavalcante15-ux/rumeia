@@ -1,8 +1,8 @@
-# PRD — Prumo
+# PRD — Rumeia
 
-**Produto:** Prumo — clareza de carreira e propósito
+**Produto:** Rumeia — clareza de carreira e propósito
 **Tagline:** "Encontre o rumo. Recomece com clareza."
-**Repositório:** https://github.com/davidcavalcante15-ux/prumo
+**Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 **Versão do documento:** 1.0 — 07/12/2026
 **Status:** Rascunho para decisão do dono (ver §13 — Decisões pendentes)
 **Autor:** Product Manager (documento de trabalho, não material de divulgação)
@@ -28,9 +28,9 @@ Dar clareza de carreira e de propósito a adultos de 25 a 35+ anos em crise de d
 
 > **A IA prepara, o humano executa. Cada minuto com o profissional é cirúrgico.**
 
-Nada no Prumo existe para alongar sessões ou vender horas. A IA faz o trabalho pesado antes da sessão (diagnóstico, contexto, dossiê, perguntas prioritárias) e depois dela (plano de ação em etapas, registro, acompanhamento). O tempo humano — o mais caro e escasso do produto — é gasto apenas onde só um humano resolve: julgamento, confronto honesto, decisão e responsabilização.
+Nada no Rumeia existe para alongar sessões ou vender horas. A IA faz o trabalho pesado antes da sessão (diagnóstico, contexto, dossiê, perguntas prioritárias) e depois dela (plano de ação em etapas, registro, acompanhamento). O tempo humano — o mais caro e escasso do produto — é gasto apenas onde só um humano resolve: julgamento, confronto honesto, decisão e responsabilização.
 
-### 1.4 O que o Prumo NÃO é
+### 1.4 O que o Rumeia NÃO é
 
 - Não é terapia disfarçada de mentoria (ver §11 — Ética e LGPD).
 - Não é um curso, uma biblioteca de vídeos ou um feed de motivação.
@@ -70,13 +70,13 @@ Este PRD **não apresenta estatísticas de mercado como fato**, porque nenhuma f
 
 ### 3.1 Proposta de valor
 
-**Para adultos de 25 a 35+ anos travados na carreira, o Prumo é o único lugar que combina diagnóstico por IA, plano de 90 dias e sessões humanas cirúrgicas — para que você saia da indecisão com um rumo, um plano e alguém cobrando o próximo passo.**
+**Para adultos de 25 a 35+ anos travados na carreira, o Rumeia é o único lugar que combina diagnóstico por IA, plano de 90 dias e sessões humanas cirúrgicas — para que você saia da indecisão com um rumo, um plano e alguém cobrando o próximo passo.**
 
 ### 3.2 Posicionamento contra os substitutos
 
-| Substituto | O que ele entrega | Onde ele falha | Como o Prumo se diferencia |
+| Substituto | O que ele entrega | Onde ele falha | Como o Rumeia se diferencia |
 |---|---|---|---|
-| Terapia genérica | Escuta, elaboração emocional | Não decide rumo profissional nem monta plano de carreira | Separa com clareza: terapia cuida do emocional; mentoria decide o rumo. O Prumo faz a triagem e encaminha (ver §11) |
+| Terapia genérica | Escuta, elaboração emocional | Não decide rumo profissional nem monta plano de carreira | Separa com clareza: terapia cuida do emocional; mentoria decide o rumo. O Rumeia faz a triagem e encaminha (ver §11) |
 | Cursos soltos | Habilidade pontual | Não respondem "o que eu quero fazer" nem acompanham a execução | Curso é meio, não fim: entra dentro do Plano 90, no momento certo, com objetivo definido |
 | Coaching vazio | Motivação, promessas | Sem método, sem diagnóstico, sem acompanhamento real | Método explícito (Plano 90), IA que prepara e acompanha, humano que responsabiliza — e nenhuma promessa de resultado |
 | Conteúdo gratuito (vídeos, posts) | Inspiração | Não personaliza, não acompanha, não cobra | Personalização (diagnóstico + diário) e responsabilização (sprints + revisão semanal) |
@@ -109,7 +109,7 @@ Adultos de **25 a 35+ anos**, empregados ou em transição, com renda suficiente
 | **Objetivos** | Entender se o problema é a empresa, a área ou ela mesma; ter um plano concreto de próximos 90 dias; voltar a sentir progresso. |
 | **Objeções** | "Já tentei curso e não adiantou"; "não tenho tempo"; "será que isso não é só mais um app de autoajuda?"; preço da sessão avulsa. |
 | **Comportamento** | Consome conteúdo de carreira no celular à noite; assina e cancela apps com facilidade; decide por indicação e por prova concreta. |
-| **Jornada no Prumo** | Diagnóstico → descobre que o travamento é de direção, não de habilidade → Plano 90 com foco em transição interna ou externa → 1 sessão com mentora de carreira → sprints semanais. |
+| **Jornada no Rumeia** | Diagnóstico → descobre que o travamento é de direção, não de habilidade → Plano 90 com foco em transição interna ou externa → 1 sessão com mentora de carreira → sprints semanais. |
 
 ### 5.2 Persona 2 — "O trocador de área" (Rafael, 28 anos)
 
@@ -121,7 +121,7 @@ Adultos de **25 a 35+ anos**, empregados ou em transição, com renda suficiente
 | **Objetivos** | Comparar áreas com dados reais (rotina, salário, habilidades, impacto da IA); montar um plano de transição realista; testar a nova área antes de largar tudo. |
 | **Objeções** | "E se eu trocar e me arrepender?"; "não tenho dinheiro para largar o emprego"; desconfiança de promessas de "transição em 6 meses". |
 | **Comportamento** | Pesquisa muito antes de decidir; compara preços; valoriza dados e rotina real, não discurso motivacional. |
-| **Jornada no Prumo** | Raio-X de Mercado (compara 3 áreas) → Simulador (conversa sobre transição, entrevista) → Plano 90 de transição gradual → mentoria com alguém que já fez a mesma migração. |
+| **Jornada no Rumeia** | Raio-X de Mercado (compara 3 áreas) → Simulador (conversa sobre transição, entrevista) → Plano 90 de transição gradual → mentoria com alguém que já fez a mesma migração. |
 
 ### 5.3 Persona 3 — "A executiva em burnout leve" (Camila, 34 anos)
 
@@ -133,13 +133,13 @@ Adultos de **25 a 35+ anos**, empregados ou em transição, com renda suficiente
 | **Objetivos** | Recuperar clareza sobre o que quer (não só o que consegue); renegociar carga e limites; decidir se continua, muda de empresa ou muda de vida — sem decisão impulsiva. |
 | **Objeções** | "Não tenho tempo para mais nada"; "terapia já me ajuda, por que preciso disso?"; medo de parecer fraca; preço não é barreira, tempo é. |
 | **Comportamento** | Agenda tudo; quer eficiência e objetividade; abandona qualquer coisa que desperdice seu tempo; valoriza profissionais seniores. |
-| **Jornada no Prumo** | Triagem ética (a IA identifica sinais de sobrecarga emocional e sugere acompanhamento psicológico — sem diagnosticar) → Diagnóstico → Plano 90 com foco em limites e renegociação → sessão sênior/imersão → revisão semanal curta. |
+| **Jornada no Rumeia** | Triagem ética (a IA identifica sinais de sobrecarga emocional e sugere acompanhamento psicológico — sem diagnosticar) → Diagnóstico → Plano 90 com foco em limites e renegociação → sessão sênior/imersão → revisão semanal curta. |
 
 > **Nota:** as personas são hipóteses de trabalho baseadas no problema descrito. Devem ser validadas e ajustadas com as entrevistas de descoberta (§2.3). Nomes, idades e histórias são ilustrativos.
 
 ---
 
-## 6. Loop central do produto — Plano Prumo 90
+## 6. Loop central do produto — Plano Rumeia 90
 
 Tudo no app converge para este loop. Se uma funcionalidade não alimenta o Plano 90, ela é questionada antes de entrar no roadmap.
 
@@ -188,7 +188,7 @@ Uma enciclopédia viva de profissões — sem romantização.
 
 ### 7.3 Aba 3 — Mentores & Especialistas
 
-O marketplace humano do Prumo — onde acontece a "sessão cirúrgica".
+O marketplace humano do Rumeia — onde acontece a "sessão cirúrgica".
 
 - **Busca filtrada** por área de atuação, desafio (transição, estagnação, liderança, burnout leve etc.) e momento de vida.
 - **Dois tipos de profissional, com separação ética clara:**
@@ -198,7 +198,7 @@ O marketplace humano do Prumo — onde acontece a "sessão cirúrgica".
 - **Agendamento prévio ou sob demanda:** sessões agendadas com antecedência ou, quando houver profissional disponível, sessão imediata — sempre com o dossiê pré-sessão preparado pela IA.
 - **Curadoria de mentores:** entrada por seleção (experiência comprovada, entrevista, sessão-teste), avaliação pós-sessão pelo usuário, e desligamento de profissionais com avaliações consistentemente baixas ou conduta inadequada. A qualidade do mentor é um risco central do produto (§12) — a curadoria é funcionalidade, não processo interno solto.
 - **Pós-sessão:** o plano de ação gerado após a sessão é registrado e incorporado às sprints do Plano 90.
-- **Remuneração:** ver §9 (economia unitária) — o mentor recebe a maior parte do valor da sessão; o Prumo retém uma comissão (take rate) a definir.
+- **Remuneração:** ver §9 (economia unitária) — o mentor recebe a maior parte do valor da sessão; o Rumeia retém uma comissão (take rate) a definir.
 
 ### 7.4 Aba 4 — IA Copiloto
 
@@ -280,7 +280,7 @@ O registro do progresso — e o antídoto contra a sensação de "nada muda".
 - **CA:** (a) grupos têm tamanho máximo definido (sugestão inicial: 12 pessoas); (b) não há feed público, seguidores ou curtidas; (c) há regras de convivência visíveis e moderação; (d) o usuário pode sair do grupo a qualquer momento.
 
 ### US-12 — Assinatura e pagamento
-**Como** usuário, **quero** assinar um plano e gerenciar meu pagamento, **para** usar o Prumo sem fricção e saber exatamente o que estou pagando.
+**Como** usuário, **quero** assinar um plano e gerenciar meu pagamento, **para** usar o Rumeia sem fricção e saber exatamente o que estou pagando.
 - **CA:** (a) os três planos e preços estão visíveis antes da contratação; (b) o pagamento é processado por meio seguro (a definir — ver §13); (c) a cobrança recorrente e a data da próxima cobrança são visíveis; (d) o usuário recebe comprovante/recibo.
 
 ### US-13 — Cancelamento da assinatura
@@ -296,7 +296,7 @@ O registro do progresso — e o antídoto contra a sensação de "nada muda".
 - **CA:** (a) cada ficha exibe rotina real, habilidades, faixa salarial com fonte e data; (b) fichas sem fonte/data de salário não são publicadas; (c) o impacto da IA é apresentado com o que se sabe e o que é incerto; (d) o usuário pode comparar 2–3 profissões lado a lado.
 
 ### US-16 — Indicação
-**Como** usuário satisfeito, **quero** indicar o Prumo para alguém em momento parecido, **para** ajudar essa pessoa e (se houver recompensa) ganhar um benefício.
+**Como** usuário satisfeito, **quero** indicar o Rumeia para alguém em momento parecido, **para** ajudar essa pessoa e (se houver recompensa) ganhar um benefício.
 - **CA:** (a) o convite pode ser enviado por link; (b) a recompensa (se definida) é exibida antes do envio; (c) não há pressão ou gamificação que condicione o uso do app à indicação.
 
 ---
@@ -325,7 +325,7 @@ Todos os números desta seção são **ESTIMATIVAS com premissas explícitas**, 
 | **CAC (custo de aquisição por assinante)** | R$ 60–150 | Aquisição orgânica + paga em fase inicial, sem escala; a validar com os primeiros canais reais. |
 | **LTV (valor do tempo de vida, assinante Pro)** | R$ 360–720 | Plano Pro (R$ 59,90/mês) × permanência média de 6–12 meses. Permanência é hipótese — a validar com retenção real. |
 | **Relação LTV/CAC alvo** | ≥ 3:1 | Meta de saúde do negócio; abaixo disso, revisar aquisição ou retenção antes de escalar gasto. |
-| **Margem por sessão avulsa** | 20–30% do valor da sessão para o Prumo | Premissa: mentor recebe 70–80%. Ex.: sessão de R$ 500 → R$ 100–150 para o Prumo, R$ 350–400 para o mentor (antes de taxas de pagamento). |
+| **Margem por sessão avulsa** | 20–30% do valor da sessão para o Rumeia | Premissa: mentor recebe 70–80%. Ex.: sessão de R$ 500 → R$ 100–150 para o Rumeia, R$ 350–400 para o mentor (antes de taxas de pagamento). |
 | **Take rate do marketplace** | 20–30% | Mesma premissa acima; o take rate final é decisão do dono e negociação com os mentores. |
 | **Custo de IA por usuário/mês** | A estimar após testes com a API do Grok | Depende de volume de tokens por usuário (diagnóstico, diário, dossiês, simulador). Deve ser medido no piloto e incluído no custo por plano. |
 
@@ -408,11 +408,11 @@ Essa métrica resume o valor central: não basta assinar — é preciso estar av
 
 ## 13. Decisões pendentes do dono
 
-Itens que só o dono do Prumo pode decidir. Nada aqui deve ser assumido como decidido.
+Itens que só o dono do Rumeia pode decidir. Nada aqui deve ser assumido como decidido.
 
 | # | Decisão | Opções em aberto | Impacto se não decidida |
 |---|---|---|---|
-| 1 | **Nome final** | Prumo (atual) ou alternativas: Rumo, Norte, Bússola, Clareza | Identidade, domínio, marca, registros |
+| 1 | **Nome final** | Rumeia (atual) ou alternativas: Rumo, Norte, Bússola, Clareza | Identidade, domínio, marca, registros |
 | 2 | **Preços finais** | Essencial R$ 29,90 / Pro R$ 59,90 / Imersão R$ 119,90/mês (valores travados neste PRD) — confirmar ou ajustar | Landing page, checkout, economia unitária |
 | 3 | **Grade de benefícios por plano** | O que cada plano inclui (sessões? simulador ilimitado? grupos? dossiê?) | Onboarding, paywall, comunicação de valor |
 | 4 | **Psicólogos no lançamento?** | Incluir psicólogos desde o dia 1, ou lançar só com mentores e incluir psicólogos depois | Triagem, curadoria, risco regulatório, posicionamento |
@@ -450,4 +450,4 @@ Itens que só o dono do Prumo pode decidir. Nada aqui deve ser assumido como dec
 
 ---
 
-*Documento de trabalho do repositório Prumo — https://github.com/davidcavalcante15-ux/prumo*
+*Documento de trabalho do repositório Rumeia — https://github.com/davidcavalcante15-ux/rumeia*

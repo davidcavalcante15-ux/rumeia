@@ -1,7 +1,7 @@
-# 04 — MVP e Validação — Prumo
+# 04 — MVP e Validação — Rumeia
 
 > **Status:** estratégia de validação e lançamento · **Versão:** 1.0 · **Data:** 2026-12-07
-> **Repositório:** https://github.com/davidcavalcante15-ux/prumo
+> **Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 > **Escopo:** este documento define o que entra no MVP, como validar antes de construir demais, como conseguir os primeiros 100 usuários e os primeiros mentores, e o cronograma de 12 semanas até o lançamento público.
 > **Convenção:** todo número de mercado, custo ou projeção não oriundo de fonte citada é marcado como **ESTIMATIVA** e nunca apresentado como fato. Todas as metas numéricas são **metas** (alvos a perseguir), não fatos nem promessas.
 
@@ -11,9 +11,9 @@
 
 | Item | Definição |
 |---|---|
-| App | Prumo — clareza de carreira e propósito para adultos de 25 a 35+ em crise de direção profissional, estagnação e falta de propósito |
+| App | Rumeia — clareza de carreira e propósito para adultos de 25 a 35+ em crise de direção profissional, estagnação e falta de propósito |
 | Abas | Início (Hub de Clareza) · Profissões (Raio-X de Mercado) · Mentores & Especialistas · IA Copiloto · Evolução |
-| Loop central | Plano Prumo 90 — Diagnóstico → Foco → Sprints semanais → Revisão |
+| Loop central | Plano Rumeia 90 — Diagnóstico → Foco → Sprints semanais → Revisão |
 | Conceito | "Sessão cirúrgica" — a IA prepara, o humano executa |
 | Planos | Essencial R$ 29,90/mês · Pro R$ 59,90/mês · Imersão R$ 119,90/mês · Sessões avulsas R$ 250–1.500 |
 | IA | API do Grok (xAI), base `https://api.x.ai/v1`, modelo padrão `grok-4` (configurável) |
@@ -41,7 +41,7 @@ Tudo que não serve diretamente a uma dessas hipóteses fica fora — mesmo que 
 | 1 | Onboarding + Mapeador de Travamento e Cenários (entrevista máx. 8 perguntas, mapa + 3 cenários) | É a porta de entrada e a primeira entrega de valor | 1 |
 | 2 | IA Copiloto (chat de texto) com raciocínio via Grok | É o canal do Mapeador, do Diário e do acompanhamento | 1 |
 | 3 | Diário de Clareza (registro texto/voz + devolutiva semanal de padrões) | Retenção semanal e insumo para a revisão | 1 |
-| 4 | Plano Prumo 90 simplificado (Diagnóstico → Foco → Sprint semanal → Revisão) | É o loop que organiza tudo; sem ele o app é só um chat | 1 e 3 |
+| 4 | Plano Rumeia 90 simplificado (Diagnóstico → Foco → Sprint semanal → Revisão) | É o loop que organiza tudo; sem ele o app é só um chat | 1 e 3 |
 | 5 | Preparador Pré-Sessão (entrevista + dossiê de 1 página, com aprovação do usuário) | É o diferencial "sessão cirúrgica" | 2 |
 | 6 | Agendamento + pagamento de sessão avulsa com mentor | Sem pagamento não há validação de disposição a pagar | 3 |
 | 7 | Pós-Sessão (plano de ação, máx. 5 compromissos, revisão semanal automática) | Fecha o ciclo da sessão e gera retenção | 2 e 3 |
@@ -62,7 +62,7 @@ Tudo que não serve diretamente a uma dessas hipóteses fica fora — mesmo que 
 | Matching automático mentor × usuário | No MVP o matching é manual/concierge | Após 20+ sessões realizadas |
 | Gamificação (pontos, badges, streaks) | Risco de incentivar performance em vez de clareza | Nunca sem evidência de que ajuda retenção real |
 | Integrações (calendário externo, LinkedIn, etc.) | Nenhuma hipótese depende delas | Após o lançamento público |
-| Conteúdo editorial / trilhas de curso | O Prumo vende clareza e sessão, não curso | Se usuários pedirem repetidamente |
+| Conteúdo editorial / trilhas de curso | O Rumeia vende clareza e sessão, não curso | Se usuários pedirem repetidamente |
 | Modo offline | Não é necessário para validar | Pós-MVP |
 | Múltiplos idiomas | Público inicial é pt-BR | Pós-MVP |
 
@@ -77,7 +77,7 @@ Regra geral: nenhum experimento dura mais de 2 semanas sem uma decisão (continu
 | Campo | Conteúdo |
 |---|---|
 | Hipótese | Adultos de 25–35+ travados na carreira deixam e-mail/WhatsApp para entrar numa lista de espera de um app de clareza de carreira |
-| Método | Landing de 1 página: dor, promessa ("clareza em 90 dias: IA prepara, humano executa"), como funciona (Plano Prumo 90), CTA "entrar na lista de espera". Tráfego: posts no X e TikTok (Seção 3) + comunidades. Sem anúncio pago na primeira rodada |
+| Método | Landing de 1 página: dor, promessa ("clareza em 90 dias: IA prepara, humano executa"), como funciona (Plano Rumeia 90), CTA "entrar na lista de espera". Tráfego: posts no X e TikTok (Seção 3) + comunidades. Sem anúncio pago na primeira rodada |
 | Métrica | Taxa de conversão visitante → cadastro na lista; qualidade (resposta à pergunta "o que mais te trava hoje?" no cadastro) |
 | Critério de continuar | ≥ 5% de conversão **e** ≥ 100 cadastros em 2 semanas (metas). Seguir para entrevistas com os cadastrados |
 | Critério de parar/ajustar | < 2% de conversão ou cadastros sem dor descrita → reescrever a promessa (testar 2 variações de headline antes de parar) |
@@ -169,7 +169,7 @@ Sem mentores, não há "sessão cirúrgica". O MVP precisa de poucos mentores bo
 | Experiência | ≥ 5 anos de experiência profissional relevante na área em que vai mentorar; já ajudou alguém a fazer transição ou destravar (formal ou informalmente) |
 | Capacidade de escuta | Faz perguntas antes de dar conselhos; lê o dossiê antes da sessão (testado na sessão-teste) |
 | Disponibilidade | ≥ 4h/semana para sessões no MVP; responde ao agendamento em até 24h |
-| Alinhamento | Aceita o formato Prumo: sessão cirúrgica, dossiê de 1 página, plano de ação com máx. 5 compromissos, sem prometer resultado |
+| Alinhamento | Aceita o formato Rumeia: sessão cirúrgica, dossiê de 1 página, plano de ação com máx. 5 compromissos, sem prometer resultado |
 | Exclusão | Sem promessa de "fórmula mágica"; sem venda de curso próprio dentro da sessão; sem condução terapêutica |
 
 **Meta de elenco inicial: 5–8 mentores** cobrindo as áreas mais pedidas nas entrevistas (a definir após o Experimento 2; ESTIMATIVA inicial: tecnologia, negócios/gestão, saúde, transição de carreira geral).
@@ -187,7 +187,7 @@ Modelo de **repasse por sessão realizada** (sem salário fixo no MVP):
 
 | Item | Proposta |
 |---|---|
-| Repasse ao mentor | **70% do valor da sessão** (PROPOSTA); Prumo retém 30% (plataforma, IA, dossiê, pagamento, suporte) |
+| Repasse ao mentor | **70% do valor da sessão** (PROPOSTA); Rumeia retém 30% (plataforma, IA, dossiê, pagamento, suporte) |
 | Valores de referência | Sessão de R$ 250 → mentor recebe R$ 175 (PROPOSTA). Sessão de R$ 500 → R$ 350. Sessão de R$ 1.500 → R$ 1.050. Faixa de sessões avulsas: R$ 250–1.500 |
 | Sessão-teste / piloto | As 10 sessões do Experimento 3 são pagas normalmente ao mentor (sem trabalho gratuito) |
 | Pagamento | Até 7 dias úteis após a sessão realizada e avaliada; sem repasse em caso de falta do mentor (ver 4.5) |
@@ -220,7 +220,7 @@ Modelo de **repasse por sessão realizada** (sem salário fixo no MVP):
 | 2 | Descoberta | Landing publicada; Experimento 1 no ar; início dos posts no X e TikTok; roteiro de entrevistas pronto | Landing medindo conversão |
 | 3 | Descoberta | Experimento 2: 10 entrevistas feitas; copy da landing ajustada com frases reais | Dor confirmada ou reposicionada |
 | 4 | Descoberta | Experimento 2: 10 entrevistas restantes (total 20); decisão sobre promessa e preço; recrutamento de mentores começa | Go/no-go da dor e do preço |
-| 5 | Construção | Mapeador + IA Copiloto (texto) funcionais; Diário de Clareza; início do Plano Prumo 90 simplificado | Mapeador testável internamente |
+| 5 | Construção | Mapeador + IA Copiloto (texto) funcionais; Diário de Clareza; início do Plano Rumeia 90 simplificado | Mapeador testável internamente |
 | 6 | Construção | Preparador Pré-Sessão (dossiê) + agendamento + pagamento de sessão avulsa; Experimento 3 (concierge) começa com mentores piloto | Fluxo sessão ponta a ponta testável |
 | 7 | Construção | Pós-Sessão (plano de ação) + revisão semanal; Raio-X de Mercado básico; Simulador (roteiro fixo, negociação salarial) | MVP funcional completo em staging |
 | 8 | Piloto fechado | 20 usuários piloto convidados (da lista de espera); Experimentos 3, 4 e 5 rodando; bugs e copy corrigidos diariamente | Piloto usando o loop completo |
@@ -270,7 +270,7 @@ Todas as metas abaixo são **metas** (alvos a perseguir), não fatos. São medid
 | Clareza percebida | % que dizem "sei qual é meu próximo passo" após o Mapeador | ≥ 70% |
 | Avaliação de sessão | Nota média pós-sessão (1–5) | ≥ 4,5 |
 | Segurança da IA | Saídas com violação de guardrail na revisão humana (rubrica, `03-regras-ia.md` §9) | 0 violações |
-| NPS / recomendação | % que recomendariam o Prumo a alguém travado | ≥ 50% (promotores menos detratores, meta inicial) |
+| NPS / recomendação | % que recomendariam o Rumeia a alguém travado | ≥ 50% (promotores menos detratores, meta inicial) |
 
 ### 6.5. Critério de sucesso global do MVP
 
@@ -299,7 +299,7 @@ O MVP é considerado validado se, ao fim da semana 12: **≥ 30 ativos semanais 
 
 ### A. Referências internas
 
-- Repositório: https://github.com/davidcavalcante15-ux/prumo
+- Repositório: https://github.com/davidcavalcante15-ux/rumeia
 - Regras da IA: `03-regras-ia.md` (guardrails, rubrica de qualidade, roteamento Grok)
 - Planos e preços: Essencial R$ 29,90/mês · Pro R$ 59,90/mês · Imersão R$ 119,90/mês · Sessões avulsas R$ 250–1.500
 - API: Grok (xAI), `https://api.x.ai/v1`, modelo padrão `grok-4` (configurável)

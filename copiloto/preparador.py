@@ -1,4 +1,4 @@
-"""Preparador Pré-Sessão — CLI do IA Copiloto do Prumo.
+"""Preparador Pré-Sessão — CLI do IA Copiloto do Rumeia.
 
 Recebe as respostas do usuário (via arquivo JSON ou modo interativo simples)
 e gera o dossiê pré-sessão em Markdown usando prompts/preparador.md.
@@ -56,7 +56,7 @@ def carregar_prompt() -> str:
 
 def coletar_interativo() -> dict[str, str]:
     print("=" * 60)
-    print("PRUMO — Preparador Pré-Sessão (dossiê para o mentor)")
+    print("RUMEIA — Preparador Pré-Sessão (dossiê para o mentor)")
     print("=" * 60)
     print()
     print("Responda de forma curta; deixe em branco o que não souber.")
@@ -105,7 +105,7 @@ def montar_contexto(dados: dict) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Gera o dossiê pré-sessão do Prumo (IA Copiloto)."
+        description="Gera o dossiê pré-sessão do Rumeia (IA Copiloto)."
     )
     parser.add_argument(
         "--respostas",

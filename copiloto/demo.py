@@ -1,4 +1,4 @@
-"""Demonstração não interativa do IA Copiloto do Prumo.
+"""Demonstração não interativa do IA Copiloto do Rumeia.
 
 Usa respostas de exemplo embutidas (um usuário fictício) e roda em sequência:
     1. Mapeador de Travamento e Cenários
@@ -79,7 +79,7 @@ def carregar_prompt(nome: str) -> str:
 
 def main() -> int:
     print("=" * 60)
-    print("PRUMO — Demonstração do IA Copiloto")
+    print("RUMEIA — Demonstração do IA Copiloto")
     print("=" * 60)
     print()
     print(

@@ -1,4 +1,4 @@
-"""Cliente fino do Grok (xAI) para o IA Copiloto do Prumo.
+"""Cliente fino do Grok (xAI) para o IA Copiloto do Rumeia.
 
 Usa o SDK OpenAI com base_url da xAI (API compatível com OpenAI):
 https://api.x.ai/v1

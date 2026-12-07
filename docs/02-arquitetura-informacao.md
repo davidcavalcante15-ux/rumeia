@@ -1,11 +1,11 @@
-# Prumo — Arquitetura de Informação
+# Rumeia — Arquitetura de Informação
 
 > **Documento:** 02 — Arquitetura de Informação
-> **App:** Prumo — clareza de carreira e propósito
+> **App:** Rumeia — clareza de carreira e propósito
 > **Tagline:** "Encontre o rumo. Recomece com clareza."
 > **Público:** adultos de 25 a 35+ em crise de direção profissional, estagnação e falta de propósito
 > **Status:** documento de trabalho (não publicado)
-> **Repositório:** https://github.com/davidcavalcante15-ux/prumo
+> **Repositório:** https://github.com/davidcavalcante15-ux/rumeia
 > **Data:** 07/12/2026
 
 ---
@@ -13,7 +13,7 @@
 ## 0. Leitura rápida
 
 - **Navegação principal:** 5 abas inferiores — Início (Hub de Clareza), Profissões (Raio-X de Mercado), Mentores & Especialistas, IA Copiloto, Evolução.
-- **Loop central:** Plano Prumo 90 — Diagnóstico → Foco → Sprints semanais → Revisão.
+- **Loop central:** Plano Rumeia 90 — Diagnóstico → Foco → Sprints semanais → Revisão.
 - **Conceito operacional:** "sessão cirúrgica" — a IA prepara (dossiê pré-sessão), o humano executa.
 - **Planos:** Essencial R$ 29,90/mês · Pro R$ 59,90/mês · Imersão R$ 119,90/mês. Sessões avulsas R$ 250–1.500.
 - **Regra de conteúdo:** este documento não afirma parcerias, números de mercado como fato nem credenciais de profissionais. Onde houver dado de mercado (ex.: salário), ele só aparece com fonte e data, ou não aparece.
@@ -23,7 +23,7 @@
 ## 1. Mapa da arquitetura de informação
 
 ```
-PRUMO
+RUMEIA
 │
 ├── ONBOARDING (antes das abas)
 │   ├── Boas-vindas
@@ -153,17 +153,17 @@ Nenhum fluxo principal passa de **4 níveis** a partir de uma aba (aba → seç�
 
 #### 3.1.1. Boas-vindas
 
-**Objetivo:** apresentar o Prumo em uma tela e levar o usuário ao diagnóstico inicial sem prometer resultado.
+**Objetivo:** apresentar o Rumeia em uma tela e levar o usuário ao diagnóstico inicial sem prometer resultado.
 
 **Componentes (de cima para baixo):**
-1. Logotipo Prumo + marca d'água sutil (prumo/bússola)
+1. Logotipo Rumeia + marca d'água sutil (rumeia/bússola)
 2. Título: "Encontre o rumo. Recomece com clareza."
 3. Subtítulo (2 linhas): "Um plano de 90 dias para sair da estagnação e decidir o próximo passo da sua carreira — com diagnóstico, foco e acompanhamento."
 4. Três itens com ícone + texto curto:
    - "Diagnóstico — entenda onde você está travado"
    - "Plano de 90 dias — um foco por vez, em sprints semanais"
    - "Mentores e IA — preparo com IA, decisão com pessoas"
-5. Nota pequena: "Sem promessas milagrosas. O trabalho é seu; o Prumo organiza o caminho."
+5. Nota pequena: "Sem promessas milagrosas. O trabalho é seu; o Rumeia organiza o caminho."
 6. CTA principal: "Começar meu diagnóstico"
 7. Link de texto: "Já tenho conta? Entrar"
 
@@ -215,7 +215,7 @@ Nenhum fluxo principal passa de **4 níveis** a partir de uma aba (aba → seç�
 **Componentes (de cima para baixo):**
 1. Título: "Seus dados, suas regras"
 2. Texto curto (3 frases): o que é coletado (respostas do diagnóstico, uso do app), para quê (gerar o plano e as ferramentas de IA) e o que NÃO acontece (os dados não são vendidos nem compartilhados com terceiros sem sua autorização).
-3. Checkbox 1 (obrigatório): "Li e concordo com o uso dos meus dados para gerar meu plano e as ferramentas do Prumo."
+3. Checkbox 1 (obrigatório): "Li e concordo com o uso dos meus dados para gerar meu plano e as ferramentas do Rumeia."
 4. Checkbox 2 (opcional): "Aceito receber lembretes e conteúdos por e-mail e notificação."
 5. Links de texto: "Política de Privacidade" e "Termos de Uso" (abrem em visualizador interno).
 6. CTA principal: "Concordo e ver meu resultado"
@@ -343,7 +343,7 @@ Nenhum fluxo principal passa de **4 níveis** a partir de uma aba (aba → seç�
 4. **Salário:** faixa ("R$ X a R$ Y por mês") + nível (júnior/pleno/sênior, quando houver dado) + fonte e data em destaque: "Fonte: [nome da fonte], [mês/ano]." — se não houver dado verificado: "Sem dados verificados de salário para esta profissão."
 5. **Habilidades:** duas colunas — "Técnicas" e "Comportamentais", cada uma com 3–6 itens
 6. **Impacto da IA:** selo (alto/médio/baixo) + 2–3 frases explicando o que a IA já faz e o que continua humano; sem previsões numéricas sem fonte
-7. **Cursos:** lista de cursos (nome, instituição/plataforma, formato, duração, preço quando informado) — sem selo de "recomendado pelo Prumo" salvo quando houver critério explícito
+7. **Cursos:** lista de cursos (nome, instituição/plataforma, formato, duração, preço quando informado) — sem selo de "recomendado pelo Rumeia" salvo quando houver critério explícito
 8. CTA principal (fixo no rodapé): "Definir como meu foco" — só aparece se o usuário não tiver esse foco ativo
 9. Link de texto: "Comparar com outra profissão"
 
@@ -387,7 +387,7 @@ Nenhum fluxo principal passa de **4 níveis** a partir de uma aba (aba → seç�
 **Objetivo:** dar informação suficiente para decidir o agendamento — quem é, como trabalha, o que outros dizem e quando está livre.
 
 **Componentes (de cima para baixo):**
-1. Cabeçalho: foto grande, nome, especialidade, avaliação (estrelas + nº de avaliações), selo de verificação "Perfil verificado pelo Prumo"
+1. Cabeçalho: foto grande, nome, especialidade, avaliação (estrelas + nº de avaliações), selo de verificação "Perfil verificado pelo Rumeia"
 2. **Sobre:** texto curto (até 4 linhas, com "Ler mais")
 3. **Como trabalha:** formato das sessões (online/presencial), duração (ex.: 50 min), o que acontece na sessão (3 itens)
 4. **Experiência:** lista de experiências informadas pelo mentor (cargo, área, período) — apresentadas como declaradas pelo profissional, sem selo de checagem externa
@@ -1062,7 +1062,7 @@ Matriz de acesso (✓ incluído · 🔒 bloqueado com paywall · — não se apl
 
 - **Offline:** banner fixo "Você está offline. Mostrando seus dados salvos." — leitura e escrita local funcionam (diário, notas, check-in); envio de dossiê, pagamento e agendamento ficam indisponíveis com aviso explícito; tudo sincroniza ao voltar a conexão, com confirmação "Seus dados foram sincronizados."
 - **Sessão expirada:** ao abrir o app com login expirado, tela de login simples (e-mail + senha + "Esqueci minha senha"); nenhum dado local é apagado.
-- **Manutenção:** tela "O Prumo está em manutenção. Voltamos em breve." com horário previsto quando houver; nada é perdido.
+- **Manutenção:** tela "O Rumeia está em manutenção. Voltamos em breve." com horário previsto quando houver; nada é perdido.
 - **Conta excluída:** após a exclusão (Perfil → Excluir conta), o app volta ao onboarding de boas-vindas.
 
 ---
@@ -1118,4 +1118,4 @@ Matriz de acesso (✓ incluído · 🔒 bloqueado com paywall · — não se apl
 
 ---
 
-*Documento de trabalho do app Prumo — repositório: https://github.com/davidcavalcante15-ux/prumo*
+*Documento de trabalho do app Rumeia — repositório: https://github.com/davidcavalcante15-ux/rumeia*

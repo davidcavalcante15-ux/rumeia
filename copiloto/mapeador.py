@@ -1,4 +1,4 @@
-"""Mapeador de Travamento e Cenários — CLI interativo do IA Copiloto do Prumo.
+"""Mapeador de Travamento e Cenários — CLI interativo do IA Copiloto do Rumeia.
 
 Conduz uma entrevista curta (até 8 perguntas adaptativas) e chama o Grok
 com o system prompt de prompts/mapeador.md, imprimindo o mapa do travamento
@@ -44,7 +44,7 @@ def carregar_prompt() -> str:
 def entrevistar() -> list[dict[str, str]]:
     """Faz a entrevista e devolve a lista de (pergunta, resposta)."""
     print("=" * 60)
-    print("PRUMO — Mapeador de Travamento e Cenários")
+    print("RUMEIA — Mapeador de Travamento e Cenários")
     print("=" * 60)
     print()
     print("Vou fazer algumas perguntas curtas para mapear o seu travamento.")

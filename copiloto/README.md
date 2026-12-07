@@ -1,13 +1,13 @@
-# IA Copiloto — Prumo (demonstração)
+# IA Copiloto — Rumeia (demonstração)
 
-Demonstração funcional do **IA Copiloto** do app **Prumo**, usando a API do
+Demonstração funcional do **IA Copiloto** do app **Rumeia**, usando a API do
 Grok (xAI) através do SDK OpenAI (`base_url https://api.x.ai/v1`).
 
-O Prumo ajuda adultos de 25 a 35+ anos em crise de direção profissional a
+O Rumeia ajuda adultos de 25 a 35+ anos em crise de direção profissional a
 recuperar clareza de carreira e propósito. O conceito do produto é a
 **"sessão cirúrgica"**: a IA prepara, o humano executa.
 
-Repositório do projeto: <https://github.com/davidcavalcante15-ux/prumo>
+Repositório do projeto: <https://github.com/davidcavalcante15-ux/rumeia>
 
 > **Nota importante:** sem uma `XAI_API_KEY` válida não é possível testar
 > chamadas reais à API do Grok. Os scripts falham nesse caso com uma mensagem
@@ -111,14 +111,14 @@ Para testar de verdade: crie a chave em <https://console.x.ai>, coloque-a no
 
 ## Publicação (quando quiser subir ao GitHub)
 
-O repositório previsto é <https://github.com/davidcavalcante15-ux/prumo>
+O repositório previsto é <https://github.com/davidcavalcante15-ux/rumeia>
 (usuário GitHub: `davidcavalcante15-ux`). Nada foi publicado a partir desta
 demo — os passos abaixo são apenas o roteiro para quando o David decidir subir:
 
 ```bash
-cd ~/workspace/prumo
+cd ~/workspace/rumeia
 git init                                   # se ainda não for um repo
-git remote add origin https://github.com/davidcavalcante15-ux/prumo.git
+git remote add origin https://github.com/davidcavalcante15-ux/rumeia.git
 git add copiloto
 git status                                 # confira: .env NÃO pode aparecer aqui
 git commit -m "Demo do IA Copiloto (Grok)"
